@@ -708,26 +708,247 @@ body.hasfbar{padding-bottom:64px}
 .pnl .kind{background:transparent;border-color:#56627f;color:#fff}.pnl .phead div{color:#aeb6c6}.pnl .phead b{color:#fff}.pnl .arr span{color:#aeb6c6}.pnl .arr span:hover{color:#fff}
 .pnl .srange label{color:#aeb6c6}.pnl .srange input{accent-color:#fff}.pnl .vok{color:#9fe0b8}.pnl .vbad{color:#ff9a9a}.pnl .x{color:#fff}
 .pnl .plus{background:#4a5675}.pnl .det>button:hover .plus{background:#6b7796}.pnl .det>button[aria-expanded=true] .plus{background:#fff}.pnl .det>button[aria-expanded=true] .plus::before,.pnl .det>button[aria-expanded=true] .plus::after{background:#162036}
+
+/* K2_HOME_OUTDOOR_REDESIGN_20270101 — scoped home and header styles */
+:root{--rdh-accent:#a64e28;--rdh-ink:#17263c;--rdh-soft:#f5f6f5}
+.hd .wrap{max-width:1680px;margin:auto;gap:24px}
+body:not(.inb) #gnb{visibility:visible}
+.rdh-brand-label{font-size:14px;line-height:1.4;font-weight:600;color:#475466;white-space:nowrap;border-left:1px solid #d6dbe1;padding-left:19px}
+.hd .nav{justify-content:center}
+.hd .gi{width:auto;min-width:132px;justify-content:center}
+.hd .gi>a{font-weight:600;opacity:1}
+.hd .sub{left:0;min-width:100%;text-align:left}
+.hd .sub a{line-height:1.6;color:#445065}
+.rdh-header-search{display:flex;flex:0 1 260px;min-width:180px}
+.rdh-header-search .srch{width:100%;max-width:none;flex:1}
+.rdh-header-search .srch input{font-size:14px}
+body:not(.inb) .rdh-header-search{display:none}
+body.inb .rdh-brand-label{display:none}
+.hd .pbtn{border:1px solid #b8c1cb;color:var(--rdh-ink);display:inline-flex;border-radius:5px;gap:8px;flex-shrink:0}
+body.inb .hd .pbtn{border-color:#788399;color:#fff}
+.hd .pbtn.pprn{width:auto;padding:0 14px;height:42px}
+.hd .pbtn.arb{border:0;padding:0;width:36px}
+body:not(.inb) .hd .pbtn.arb{display:none}
+.rdh-print-label{font-size:13px;font-weight:600;white-space:nowrap}
+.rdh-menu-toggle{display:none;width:42px;height:42px;align-items:center;justify-content:center;border:1px solid #c4cbd4;background:transparent;border-radius:5px;color:var(--rdh-ink);padding:8px;flex:none}
+.rdh-menu-toggle svg{width:23px;height:23px}
+body.inb .rdh-menu-toggle{color:#fff;border-color:#788399}
+.rdh-menu-print{display:none}
+#home{background:var(--rdh-soft)}
+.rdh-hero{position:relative;isolation:isolate;z-index:2;min-height:490px;display:flex;align-items:center;color:#fff;background:#263438}
+.rdh-hero>img{position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 49%}
+.rdh-hero::after{content:'';position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,rgba(11,23,29,.82),rgba(11,23,29,.6) 37%,rgba(11,23,29,.08) 77%)}
+.rdh-hero-inner{width:100%;max-width:1440px;margin:auto;padding:62px clamp(28px,5.4vw,88px) 66px}
+.rdh-eyebrow{margin:0 0 20px;font-size:13px;font-weight:600;letter-spacing:.15em;color:#f0f2ee;display:flex;align-items:center;gap:12px}
+.rdh-eyebrow::before{content:'';display:block;width:28px;height:2px;background:#d79665}
+.rdh-hero h1{font-size:clamp(38px,4vw,58px);line-height:1.22;letter-spacing:-.045em;font-weight:700;margin:0 0 22px;max-width:700px;color:#fff}
+.rdh-hero-lead{font-size:17px;line-height:1.7;letter-spacing:-.015em;color:#f2f4f3;margin:0 0 29px;max-width:560px}
+.rdh-hero-search{max-width:590px;position:relative}
+.rdh-hero-search .srch{width:100%;max-width:none;display:block;margin:0}
+.rdh-hero-search .srch input{height:60px;border:1px solid #fff;border-radius:7px;padding:0 96px 0 49px;color:#17263c;background:#fff;font-size:16px;box-shadow:0 9px 24px #08101220}
+.rdh-hero-search .srch input::placeholder{color:#626e7b;opacity:1}
+.rdh-hero-search .srch>svg{width:21px;height:21px;top:20px;left:18px;color:#526172}
+.rdh-search-submit{position:absolute;right:7px;top:7px;min-width:72px;height:46px;border:0;border-radius:4px;background:var(--rdh-accent);color:#fff;font-size:15px;font-weight:650;padding:0 17px}
+.rdh-search-submit:hover{background:#853b1d}
+.rdh-header-search .rdh-search-submit{display:none}
+.rdh-hero-search .res{top:68px;left:0;right:auto;width:100%;max-height:min(420px,55vh);border-radius:7px;color:#17263c;text-shadow:none;box-shadow:0 15px 35px #07101835}
+.rdh-hero-search .res button{font-size:15px;line-height:1.6;padding:14px 17px}
+.rdh-hero-search .res small{color:#536172;font-size:12px}
+.rdh-hero-search :focus-visible{outline:3px solid #efba7a;outline-offset:3px}
+.rdh-home-content{max-width:1440px;margin:auto;padding:40px clamp(28px,5.4vw,88px) 45px;position:relative;z-index:1}
+.rdh-section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:21px}
+.rdh-section-head h2{margin:0;font-size:24px;line-height:1.3;letter-spacing:-.035em;color:var(--rdh-ink);font-weight:700}
+.rdh-section-head p{margin:7px 0 0;font-size:14px;color:#536070}
+.rdh-text-link{border:0;background:transparent;color:#475569;font-size:14px;display:inline-flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap;padding:8px 0;font-weight:500}
+.rdh-text-link:hover{color:#17263c;text-decoration:underline;text-underline-offset:4px}
+.rdh-type-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.rdh-type-card{position:relative;display:grid;grid-template-columns:1fr auto;align-items:center;gap:18px 8px;min-height:158px;padding:24px 25px 21px;border:1px solid #d7dde2;background:#fff;color:var(--rdh-ink);border-radius:9px;text-decoration:none;transition:border-color .15s,box-shadow .15s}
+.rdh-type-card:hover{border-color:#8b98a5;box-shadow:0 5px 18px #17263c09}
+.rdh-type-icon{width:39px;height:39px;display:block;color:#33465a;grid-column:1/-1}
+.rdh-type-card strong{display:block;font-size:20px;font-weight:650;line-height:1.4;letter-spacing:-.025em}
+.rdh-arrow{display:block;width:22px;height:22px;color:#536476;flex:none}
+.rdh-start{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:28px;padding:25px 0 0;border-top:1px solid #d8dfe4}
+.rdh-start-copy{display:flex;align-items:center;gap:11px;color:#26374b;font-size:15px}
+.rdh-start-copy>svg{width:21px;height:21px;flex:none;color:#566a7d}
+.rdh-start-copy span{color:#536070;font-size:14px;margin-left:7px}
+.rdh-start .rdh-text-link{color:#17263c;font-weight:600}
+.rdh-hero img,.rdh-type-card svg{user-select:none}
+@media(min-width:1700px){.rdh-hero{min-height:550px}}
+@media(max-width:1320px){.hd .wrap{gap:18px}.rdh-brand-label{display:none}.hd .gi{min-width:125px}.rdh-header-search{flex-basis:240px}.rdh-hero-inner{padding-top:57px;padding-bottom:60px}}
+@media(max-width:1100px){
+ .hd .wrap{gap:15px}.rdh-header-search{flex:1;min-width:0}.rdh-menu-toggle{display:flex;margin-left:auto}
+ .hd .nav{display:none}.hd::after{display:none!important}.rdh-menu-open .nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:absolute;top:100%;left:0;right:0;z-index:35;max-height:calc(100dvh - 76px);overflow-y:auto;background:#fff;box-shadow:0 14px 25px #14223920;border-top:1px solid #d8dee6;padding:22px 28px 26px;gap:24px;color:#17263c}
+ .rdh-menu-open .nav .gi{display:block;width:100%;min-width:0}
+ .rdh-menu-open .nav .gi>a{display:block;padding:0 0 12px;border-bottom:1px solid #d8dee6;font-size:15px;font-weight:700;color:#17263c}
+ .rdh-menu-open .nav .gi>a::after{display:none}.rdh-menu-open .nav .sub{position:static;display:flex;min-width:0;padding:12px 0 0;gap:0;opacity:1!important;visibility:visible!important;transform:none;transition:none}
+ .rdh-menu-open .nav .sub a{padding:9px 0;white-space:normal;font-size:14px;color:#37475b}
+ .rdh-menu-print{display:flex;grid-column:1/-1;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:10px 15px;border:1px solid #b9c4d0;border-radius:5px;background:#fff;color:#17263c;font-size:14px;font-weight:600}
+ .rdh-hero{min-height:470px}.rdh-hero-inner{padding-top:55px;padding-bottom:60px}.rdh-hero h1{font-size:44px}
+ .rdh-type-card{padding:22px 18px;min-height:152px}.rdh-type-card strong{font-size:18px}.rdh-type-grid{gap:12px}
+}
+@media(max-width:700px){
+ .hd .wrap{height:64px;padding-left:20px;padding-right:20px;gap:12px}.hd .logo img{height:20px}.rdh-menu-toggle{width:38px;height:38px;padding:7px}
+ .hd .pbtn.arb{display:none!important}.hd .pbtn.pprn{height:38px;min-width:38px;padding:8px;display:none!important}
+ body:not(.inb) .hd .pbtn.pprn{display:inline-flex!important;margin-left:auto}.rdh-print-label{display:none}
+ body:not(.inb) .rdh-menu-toggle{margin-left:0}.rdh-header-search .srch input{height:38px;font-size:13px;padding-left:33px;padding-right:8px}.rdh-header-search .srch>svg{left:11px;top:11px;width:16px;height:16px}
+ .rdh-header-search .res{position:fixed;left:12px;right:12px;top:59px;width:auto;max-height:65vh}
+ .rdh-menu-open .nav{grid-template-columns:1fr;gap:22px;padding:22px 24px;max-height:calc(100dvh - 64px)}
+ .rdh-menu-open .nav .sub{display:grid;grid-template-columns:1fr 1fr;column-gap:20px}.rdh-menu-open .nav .gi>a{font-size:16px}.rdh-menu-open .nav .sub a{min-height:42px;display:flex;align-items:center;padding:7px 0}
+ body.inb .mcat{top:64px}.rdh-hero{min-height:445px;align-items:flex-end}.rdh-hero>img{object-position:62% center}
+ .rdh-hero::after{background:linear-gradient(90deg,rgba(11,23,29,.78),rgba(11,23,29,.33)),linear-gradient(0deg,rgba(11,23,29,.46),transparent 70%)}
+ .rdh-hero-inner{padding:44px 23px 38px}.rdh-eyebrow{font-size:11px;letter-spacing:.12em;margin-bottom:20px;gap:10px}.rdh-eyebrow::before{width:22px}
+ .rdh-hero h1{font-size:38px;line-height:1.22;letter-spacing:-.04em;margin-bottom:18px}.rdh-hero-lead{font-size:14px;line-height:1.75;max-width:300px;margin-bottom:24px}
+ .rdh-hero-search .srch input{height:54px;font-size:14px;padding-left:42px;padding-right:74px;border-radius:6px}.rdh-hero-search .srch>svg{left:14px;top:18px;width:18px;height:18px}
+ .rdh-search-submit{right:6px;top:6px;min-width:57px;height:42px;padding:0 12px;font-size:14px}.rdh-hero-search .res{top:61px;max-height:50vh}
+ .rdh-home-content{padding:30px 20px 34px}.rdh-section-head{align-items:flex-start;margin-bottom:17px;gap:10px}.rdh-section-head h2{font-size:21px}.rdh-section-head p{font-size:13px;margin-top:5px}.rdh-section-head .rdh-text-link{font-size:12px;padding:3px 0;gap:5px}
+ .rdh-type-grid{grid-template-columns:1fr 1fr;gap:11px}.rdh-type-card{min-height:137px;padding:20px 16px 18px;gap:15px 5px}.rdh-type-icon{width:34px;height:34px}.rdh-type-card strong{font-size:16px;line-height:1.45}.rdh-arrow{width:18px;height:18px}
+ .rdh-start{margin-top:24px;padding-top:21px;align-items:flex-start;gap:10px}.rdh-start-copy{font-size:14px;align-items:flex-start;gap:8px}.rdh-start-copy>svg{width:19px;height:19px;margin-top:2px}.rdh-start-copy span{display:block;font-size:12px;margin:4px 0 0}.rdh-start .rdh-text-link{font-size:12px;gap:5px;padding-top:1px}
+}
+@media(prefers-reduced-motion:reduce){.rdh-type-card{transition:none}}
+@media print{.rdh-menu-toggle,.rdh-home-content,.rdh-hero{display:none!important}}
+/* End K2_HOME_OUTDOOR_REDESIGN_20270101 */
+
+
+/* K2R_DETAILS_CSS_START */
+.k2r-guide{--k2r-navy:#17263c;--k2r-blue:#2563eb;--k2r-text:#25334a;--k2r-sub:#536174;--k2r-border:#dfe5ed;--k2r-green:#15803d;--k2r-red:#c62828;--k2r-amber:#9a4a08;color:var(--k2r-text)}
+.k2r-guide .dstep{padding:0 clamp(22px,2.4vw,40px);margin:0 0 36px;border:1px solid var(--k2r-border);border-radius:12px;background:#fff;box-shadow:none;overflow:hidden;scroll-margin-top:110px}
+.k2r-guide .k2r-step-head{display:flex;align-items:center;gap:16px;padding:25px 0;border-bottom:2px solid var(--k2r-navy)}
+.k2r-guide .k2r-stage{flex:none;font:700 12px/1.5 var(--en);letter-spacing:1px;color:var(--k2r-navy);padding:7px 10px;background:#eef2f8;border-radius:5px}
+.k2r-guide .k2r-step-head h3{margin:0;font-size:23px;line-height:1.4;letter-spacing:-.6px;color:var(--k2r-navy)}
+.k2r-guide .k2r-stage-count{margin-left:auto;white-space:nowrap;font-size:13px;color:var(--k2r-sub)}
+.k2r-guide .drow{display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);grid-template-rows:auto 1fr;column-gap:clamp(28px,3vw,56px);row-gap:20px;min-height:0;padding:36px 0 40px!important;border-bottom:1px solid var(--k2r-border)!important;align-items:start;scroll-margin-top:110px}
+.k2r-guide .drow:last-of-type{border-bottom:0!important}
+.k2r-guide .drow.novis{grid-template-columns:minmax(0,1fr);max-width:none}
+.k2r-guide .k2r-rule-head{grid-column:1;grid-row:1;min-width:0}
+.k2r-guide .dno{display:flex;gap:10px;align-items:center;margin-bottom:12px;font:700 13px/1.4 var(--en);color:#67778d}
+.k2r-guide .k2r-rule-head h4{margin:0;color:var(--k2r-navy);font-size:clamp(21px,1.55vw,27px);font-weight:700;line-height:1.45;letter-spacing:-.6px;overflow-wrap:anywhere}
+.k2r-key{font:inherit;font-weight:800;background:#eef3fb;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:0 .1em;border-radius:3px;color:#17263c}
+.k2r-tag{display:inline-flex;align-items:center;min-height:24px;padding:3px 9px;border-radius:4px;white-space:nowrap;font:700 12px/1.4 'Pretendard',sans-serif;letter-spacing:0}
+.k2r-tag-danger{color:#b51c24;background:#fff0f0}.k2r-tag-caution{color:#934107;background:#fff4e7}.k2r-tag-neutral{color:#254367;background:#eaf0f8}
+.k2r-guide .k2r-rule-copy{grid-column:1;grid-row:2;display:flex;flex-direction:column;gap:20px;min-width:0}
+.k2r-guide .k2r-note{margin:0;padding:0}
+.k2r-guide .k2r-note h5{margin:0 0 7px;color:var(--k2r-navy);font-size:13px;font-weight:750;line-height:1.4;letter-spacing:-.1px}
+.k2r-guide .k2r-note p{margin:0;font-size:16px;line-height:1.8;color:var(--k2r-text);overflow-wrap:anywhere}
+.k2r-guide .k2r-caution{padding-left:14px;border-left:3px solid #e3b06e}
+.k2r-guide .k2r-caution h5{color:var(--k2r-amber)}
+.k2r-guide .k2r-action h5{color:#23466b}
+.k2r-guide .rtx{color:var(--k2r-red)}
+.k2r-guide .d3d{align-self:flex-start;min-height:44px;margin:0;border:1px solid #c9d3df;border-radius:6px;padding:10px 15px;font-size:14px;line-height:1.45;text-decoration:none;color:var(--k2r-navy);background:#fff}
+.k2r-guide .d3d:hover{background:#f4f7fb;border-color:#8d9fb5}
+.k2r-guide .dvis,.k2r-guide .dvis.dgrid{position:relative;grid-column:2;grid-row:1/3;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;gap:18px;align-items:start}
+.k2r-guide .dvis.k2r-single{grid-template-columns:minmax(0,1fr);max-width:540px;width:100%;justify-self:center}
+.k2r-guide .k2r-photo{margin:0;min-width:0}
+.k2r-guide .k2r-photo-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:36px;margin-bottom:8px}
+.k2r-guide .k2r-photo-bar b{font-size:13px;font-weight:750;color:#44536a;background:#edf1f6;border-radius:4px;line-height:1.45;padding:4px 9px}
+.k2r-guide .k2r-photo-bar b.g{color:#126b34;background:#eaf6ef}.k2r-guide .k2r-photo-bar b.r{color:#b51c24;background:#fff0f0}
+.k2r-guide .k2r-photo-bar>span{font-size:12px;font-weight:500;line-height:1.4;color:#5b6a7e}
+.k2r-guide .dph,.k2r-guide .dgrid .dph{position:relative;width:100%;height:auto;aspect-ratio:4/5;border:1px solid #e2e7ee;border-radius:8px;background:#f3f5f8;padding:12px;overflow:hidden}
+.k2r-guide .dph img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;transform:none;transition:opacity .15s}
+.k2r-guide .dph:hover img{transform:none;opacity:.94}
+.k2r-guide .dmodel{height:auto;aspect-ratio:4/5;border-radius:8px;border-color:#dfe5ed}
+.k2r-guide .dfig figcaption,.k2r-guide .dgrid .dfig figcaption{height:auto;min-height:0;overflow:visible;margin:10px 0 0;font-size:14px;line-height:1.65;color:#46546a;overflow-wrap:anywhere}
+.k2r-guide .dmore{height:auto;min-height:44px;grid-column:1/-1;align-self:auto;justify-self:end;margin:0;padding:9px 0 3px;font-size:14px;color:var(--k2r-navy);text-decoration:none;border-bottom:1px solid #aebccc;line-height:1.5}
+.k2r-guide .dmore:hover{color:#1d4ed8;border-color:#1d4ed8}
+.k2r-guide .k2r-correction{grid-template-columns:minmax(0,1fr) 26px minmax(0,1fr);column-gap:9px}
+.k2r-correction-arrow{align-self:center;justify-self:center;display:grid;place-items:center;width:26px;height:26px;background:#17263c;border-radius:50%;color:#fff;font-size:17px;font-weight:500}
+.k2r-table-wrap{max-width:100%;overflow:auto}
+.k2r-rule-table{border-collapse:collapse;width:100%;margin:0;color:#25334a;font-size:14px;line-height:1.65;text-align:left}
+.k2r-rule-table caption{text-align:left;caption-side:top;margin-bottom:9px;font-size:13px;font-weight:750;color:#17263c}
+.k2r-rule-table th,.k2r-rule-table td{border-bottom:1px solid #dfe5ed;padding:10px 12px;vertical-align:top;min-width:82px;overflow-wrap:anywhere}
+.k2r-rule-table th{background:#edf2f8;border-top:1px solid #d4dce6;font-weight:700;color:#263c58}
+.k2r-rule-table tbody tr:nth-child(even){background:#f9fafc}
+.k2r-guide .k2r-step-nav{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;align-items:center;padding:22px 0 26px;border-top:1px solid var(--k2r-border)}
+.k2r-step-nav button{display:flex;flex-direction:column;justify-content:center;gap:4px;min-height:60px;padding:10px 16px;border:1px solid #ccd6e2;border-radius:7px;color:#17263c;background:#fff;text-align:left;line-height:1.4}
+.k2r-step-nav button>span{font-size:12px;font-weight:600;color:#5a6c84}.k2r-step-nav button>b{font-size:14px;font-weight:700}
+.k2r-step-nav .k2r-next{background:#17263c;border-color:#17263c;color:#fff;text-align:right}.k2r-step-nav .k2r-next>span{color:#d4e0ef}
+.k2r-step-nav .k2r-restart{text-align:right}.k2r-step-nav button:hover{border-color:#2563eb}.k2r-step-nav .k2r-next:hover{background:#223e63}
+.k2r-step-position{font:600 12px var(--en);color:#67778d;white-space:nowrap}
+#flow.k2r-flow{border:1px solid #dbe3ed;border-radius:10px;overflow:hidden;margin-bottom:30px;background:#fff;gap:0}
+#flow.k2r-flow button{position:relative;flex:1 1 0;min-height:94px;display:flex;flex-direction:row;align-items:center;gap:12px;padding:18px clamp(12px,1.5vw,24px);border-right:1px solid #e1e7ef;border-bottom:3px solid transparent;text-align:left}
+#flow.k2r-flow button:last-child{border-right:0}.k2r-flow-number{flex:none;font:600 15px var(--en);color:#687b94}
+.k2r-flow-text{display:flex;flex-direction:column;gap:5px}
+#flow.k2r-flow b{font-size:15px;line-height:1.45;color:#17263c}#flow.k2r-flow small{font-size:12px;line-height:1.35;color:#5c6c82}
+.k2r-flow-chevron{margin-left:auto;color:#8291a5;font-size:17px}
+#flow.k2r-flow button:hover{background:#f4f7fc;border-bottom-color:#2563eb}
+.k2r-guide :focus-visible,#flow.k2r-flow :focus-visible{outline:3px solid #2563eb;outline-offset:3px}
+#print .k2r-print-table{grid-column:1/-1;overflow:visible;margin:1.5mm 0 1mm}
+#print .k2r-rule-table{width:100%;font-size:8.5pt;line-height:1.45}
+#print .k2r-rule-table caption{font-size:8pt;margin-bottom:1mm}
+#print .k2r-rule-table th,#print .k2r-rule-table td{padding:1.5mm 2mm;min-width:0;border-color:#ccd5e0}
+#print .k2r-rule-table thead{display:table-header-group}#print .k2r-rule-table tr{break-inside:avoid}
+#print .k2r-tag{min-height:0;font-size:6.5pt;padding:.5mm 1.5mm;margin-left:1mm}
+#print .k2r-print .pdp{align-content:start}
+@media (min-width:1600px){.k2r-guide .dph,.k2r-guide .dgrid .dph{max-height:440px;aspect-ratio:4/5}}
+@media (max-width:1100px){.k2r-guide .drow{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);column-gap:28px}.k2r-guide .dvis,.k2r-guide .dvis.dgrid{gap:12px}#flow.k2r-flow button{gap:9px}.k2r-flow-chevron{display:none}}
+@media (max-width:900px){
+ .k2r-guide .dstep{padding:0 22px;border-radius:9px;margin-bottom:26px}
+ .k2r-guide .drow{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;gap:23px;padding:29px 0 32px!important}
+ .k2r-guide .k2r-rule-head{grid-column:1;grid-row:1}
+ .k2r-guide .dvis,.k2r-guide .dvis.dgrid{grid-column:1;grid-row:2;gap:18px;max-width:none;justify-self:stretch}
+ .k2r-guide .k2r-rule-copy{grid-column:1;grid-row:3;gap:18px}
+ .k2r-guide .novis .k2r-rule-copy{grid-row:2}
+ .k2r-guide .k2r-rule-head h4{font-size:25px}
+ .k2r-guide .dph,.k2r-guide .dgrid .dph{aspect-ratio:4/4.6;max-height:460px}
+ .k2r-guide .k2r-correction{grid-template-columns:minmax(0,1fr) 26px minmax(0,1fr);column-gap:9px}
+ #flow.k2r-flow{overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:thin;flex-wrap:nowrap;margin-bottom:24px}
+ #flow.k2r-flow button{min-width:176px;flex:1 0 176px;min-height:84px;padding:15px;scroll-snap-align:start}
+}
+@media (max-width:600px){
+ .k2r-guide .dstep{padding:0 17px;border-radius:8px}
+ .k2r-guide .k2r-step-head{gap:10px;align-items:flex-start;flex-wrap:wrap;padding:20px 0}
+ .k2r-guide .k2r-stage{padding:5px 8px;font-size:10px}
+ .k2r-guide .k2r-step-head h3{font-size:20px;line-height:1.35;flex:1}
+ .k2r-guide .k2r-stage-count{display:none}
+ .k2r-guide .drow{gap:22px;padding:25px 0 29px!important}
+ .k2r-guide .k2r-rule-head h4{font-size:23px;line-height:1.5;letter-spacing:-.5px}
+ .k2r-guide .dno{margin-bottom:11px}
+ .k2r-guide .dvis,.k2r-guide .dvis.dgrid,.k2r-guide .dvis.k2r-single{grid-template-columns:minmax(0,1fr);gap:22px;max-width:none}
+ .k2r-guide .dph,.k2r-guide .dgrid .dph{aspect-ratio:4/4.8;max-height:none;padding:12px}
+ .k2r-guide .k2r-photo-bar{margin-bottom:7px;min-height:32px}
+ .k2r-guide .dfig figcaption,.k2r-guide .dgrid .dfig figcaption{font-size:14px;line-height:1.65}
+ .k2r-guide .k2r-note p{font-size:16px;line-height:1.8}
+ .k2r-guide .k2r-caution{padding-left:12px}
+ .k2r-guide .dvis.k2r-correction{gap:14px}
+ .k2r-correction-arrow{transform:rotate(90deg);width:28px;height:28px}
+ .k2r-guide .dmore{justify-self:stretch;text-align:center;border:1px solid #cbd6e3;border-radius:6px;padding:10px 14px;min-height:44px}
+ .k2r-rule-table{font-size:14px}.k2r-rule-table th,.k2r-rule-table td{padding:9px;min-width:92px}
+ .k2r-guide .k2r-step-nav{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;padding:20px 0}
+ .k2r-step-position{display:none}.k2r-step-nav button{min-height:67px;padding:10px 12px}
+ .k2r-step-nav button>b{font-size:13px}.k2r-step-nav button>span{font-size:11px}
+}
+@media (prefers-reduced-motion:reduce){.k2r-guide *,#flow.k2r-flow *{scroll-behavior:auto!important;transition:none!important}}
+/* K2R_DETAILS_CSS_END */
 </style>
 </head>
 <body>
 <header class="hd"><div class="wrap">
  <button class="logo" type="button" id="goHome" aria-label="처음 화면으로"><img class="d" src="__LOGO_D__" alt="K2 KOREA"><img class="w" src="__LOGO_W__" alt="K2 KOREA"></button>
+ <span class="rdh-brand-label">협력사 납품가이드</span>
  <nav class="nav" id="gnb" aria-label="주 메뉴"></nav>
- <form class="srch" role="search" id="sform"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+ <div class="rdh-header-search" id="rdhHeaderSearch"><form class="srch" role="search" id="sform"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
   <label for="q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">규칙 검색</label>
   <input id="q" type="search" autocomplete="off" placeholder="궁금한 내용 검색 · 예: 박스 무게">
-  <div class="res" id="res" role="listbox"></div></form>
- <button class="pbtn arb pico" type="button" data-go="allrules" title="전체 규칙" aria-label="전체 규칙"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg></button><button class="pbtn pprn pico" type="button" id="printBtn" title="인쇄" aria-label="인쇄"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8V3h10v5"/><rect x="3" y="8" width="18" height="9" rx="2"/><path d="M7 14h10v7H7z"/><path d="M17.5 11h.01"/></svg></button>
+  <button class="rdh-search-submit" type="submit">검색</button><div class="res" id="res" role="listbox" aria-label="검색 결과"></div></form></div>
+ <button class="pbtn arb pico" type="button" data-go="allrules" title="전체 규칙" aria-label="전체 규칙"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg></button><button class="pbtn pprn" type="button" id="printBtn" title="인쇄" aria-label="인쇄"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8V3h10v5"/><rect x="3" y="8" width="18" height="9" rx="2"/><path d="M7 14h10v7H7z"/><path d="M17.5 11h.01"/></svg><span class="rdh-print-label">납품규칙 인쇄</span></button>
+ <button class="rdh-menu-toggle" id="rdhMenuToggle" type="button" aria-label="전체 메뉴" aria-expanded="false" aria-controls="gnb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
 </div></header>
 
 <main id="home">
- <div class="wrap">
-  <section class="hero"><img id="heroImg" src="" alt="K2 여주 물류센터 외관"><div class="hov"></div>
-   <div class="htx"><span class="hk">K2 KOREA · PARTNER GUIDE</span><h1>협력사<br>납품가이드</h1><p>사진으로 확인하고, 기준에 맞게 준비합니다.</p><button type="button" class="hfst" data-go="first">처음 납품하시나요? <i aria-hidden="true">→</i></button></div></section>
-  <nav class="hbar" id="hbar" aria-label="메뉴"></nav>
-  <div class="hdwrap" id="hdwrap"><div class="hdrop" id="hdrop"><div class="hdin" id="hdin"></div></div></div>
-  <section class="fst" id="fstHome" hidden></section>  <!-- 메인 하단 체크리스트는 숨김: 처음 납품하시나요? 버튼은 납품 가이드 페이지로 이동 -->
+ <section class="rdh-hero" aria-labelledby="rdhTitle">
+  <img id="heroImg" src="" alt="산 능선과 숲을 바라보는 등산객" fetchpriority="high" decoding="async">
+  <div class="rdh-hero-inner">
+   <p class="rdh-eyebrow">K2 협력사 납품가이드</p>
+   <h1 id="rdhTitle">한눈에 확인하는<br>납품의 기준.</h1>
+   <p class="rdh-hero-lead">상품별 포장부터 입고예약까지.<br>필요한 기준을 사진과 함께 확인하세요.</p>
+   <div class="rdh-hero-search" id="rdhHeroSearch"></div>
+  </div>
+ </section>
+ <div class="rdh-home-content">
+  <section aria-labelledby="rdhTypeTitle">
+   <div class="rdh-section-head"><div><h2 id="rdhTypeTitle">상품별 포장 기준</h2><p>납품할 상품을 선택하세요.</p></div><a class="rdh-text-link" href="#b-ptypes" data-go="ptypes">포장 유형 비교 <span aria-hidden="true">→</span></a></div>
+   <div class="rdh-type-grid" id="rdhTypeGrid"></div>
+  </section>
+  <div class="rdh-start"><div class="rdh-start-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 3h11l3 3v15H5zM15 3v4h4M8 11h8M8 15h8"/></svg><div><strong>처음 납품하시나요?</strong><span>준비 순서부터 차근차근 확인하세요.</span></div></div><a class="rdh-text-link" href="#b-first" data-go="first">납품 가이드 <span aria-hidden="true">→</span></a></div>
  </div>
 </main>
 
@@ -737,7 +958,7 @@ body.hasfbar{padding-bottom:64px}
  <div class="bnr" id="bnr"></div>
  <section class="board"><div class="wrap">
   <div class="bhead" id="bhead"></div>
-  <div class="flow" id="flow" aria-label="포장 순서"></div>
+  <div class="flow" id="flow" aria-label="작업 단계"></div>
   <div id="extra"></div>
   <div class="lay"><div class="cards" id="cards"></div><aside class="pnl" id="pnl" aria-label="선택한 항목" aria-live="polite"></aside></div>
  </div></section>
@@ -844,9 +1065,9 @@ const grpMembers = b => grpOfPage(b) ? catPages(b.cat).filter(x => grpOfPage(x) 
 function renderChrome() {
   const subOf = c => c.pages.length > 1 ? menuPages(c).map(p => `<a href="#b-${p.id}" data-go="${p.id}">${esc(p.tab)}</a>`).join('')
     : !c.pages[0].steps.length ? `<a href="#b-${c.pages[0].id}" data-go="${c.pages[0].id}">${esc(c.pages[0].tab)}</a>` : c.pages[0].steps.map(s => `<a href="#b-${c.pages[0].id}" data-go="${c.pages[0].id}" data-step="${s.n}">${esc(s.t)}</a>`).join('');
-  $('#gnb').innerHTML = CATS.map(c => `<div class="gi"><a href="#b-${c.pages[0].id}" data-cat="${esc(c.name)}">${esc(c.name)}</a><div class="sub">${subOf(c)}</div></div>`).join(''); fitMenu();
+  $('#gnb').innerHTML = CATS.map(c => `<div class="gi"><a href="#b-${c.pages[0].id}" data-cat="${esc(c.name)}">${esc(c.name)}</a><div class="sub">${subOf(c)}</div></div>`).join('') + '<button type="button" class="rdh-menu-print" id="rdhMenuPrint">납품규칙 인쇄</button>'; fitMenu();
   $('#mcat').innerHTML = CATS.map(c => `<a href="#b-${c.pages[0].id}" data-cat="${esc(c.name)}">${esc(c.name)}</a>`).join('');
-  $('#heroImg').src = srcOf((CATS[0] || {}).img);
+  $('#heroImg').src = srcOf('home-outdoor-hero.webp');
   renderHbar(); requestAnimationFrame(reserveHdrop); if (document.fonts) document.fonts.ready.then(reserveHdrop);
 }
 const narrow = () => matchMedia('(max-width:1100px)').matches;
@@ -874,7 +1095,7 @@ function route(keepSel) {
   S.view = v; S.mi = 0; S.more = false; S.pi = {ok: 0, bad: 0};
   document.body.classList.toggle('inb', v !== 'home');
   document.querySelectorAll('[data-cat]').forEach(a => { const on = a.dataset.cat === catOf(v); a.classList.toggle('on', on); on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
-  $('#home').hidden = v !== 'home'; $('#boardView').hidden = v === 'home'; if (v === 'home') { requestAnimationFrame(reserveHdrop); renderFirst(); }
+  $('#home').hidden = v !== 'home'; $('#boardView').hidden = v === 'home'; rdhSyncChrome(); if (v === 'home') { requestAnimationFrame(reserveHdrop); renderFirst(); }
   if (typeof renderFbar === 'function') renderFbar();
   closeSheet();
   if (v !== 'home') {
@@ -1002,37 +1223,84 @@ function rnoteHTML() {
 }
 
 /* 한눈 보기: 기준마다 설명(왼쪽)과 정상·불량 사진(오른쪽)을 PPT처럼 한 줄에 놓고, 사진을 누르면 바로 크게 봄 */
+/* K2R_DETAILS_START: presentation only; source rules and image classifications are unchanged. */
+function k2rPhotoPlan(x) {
+  const media = x.media || [], ok = media.filter(q => q[3] === 'ok'), bad = media.filter(q => q[3] === 'bad');
+  const list = [...ok, ...bad, ...media.filter(q => q[3] !== 'ok' && q[3] !== 'bad')];
+  const pr = media.find(q => q[0] === 'prob'), fx = media.find(q => q[0] === 'fix');
+  const shown = x.grid ? (x.grid === true ? media.slice() : media.slice(0, +x.grid))
+    : pr && fx ? [pr, fx]
+    : x.okpair && ok.length >= 2 ? ok.slice(0, 2)
+    : ok.length && bad.length ? [ok[0], bad[0]]
+    : list.slice(0, 2);
+  return {list, shown, rest: list.filter(q => !shown.includes(q)), correction: !x.grid && !!pr && !!fx};
+}
+function k2rPhotoLabel(q) {
+  return q[3] === 'ok' ? '정상' : q[3] === 'bad' ? '불량' : (KIND[q[0]] || [0, '참고'])[1];
+}
+function k2rRuleTag(value) {
+  if (!value) return '';
+  const kind = /반송|입고\s*(거부|불가)/.test(value) ? 'danger' : /시정|주의/.test(value) ? 'caution' : 'neutral';
+  return `<span class="k2r-tag k2r-tag-${kind}">${esc(value)}</span>`;
+}
+function k2rTitle(value) {
+  return esc(value).replace(/(\d+(?:\.\d+)?\s*(?:kg|cm|mm|PCS|팩|장|분|회|박스)(?:\s*(?:미만|이하|이상|이내|초과))?)/gi, '<strong class="k2r-key">$1</strong>');
+}
+function k2rTable(x, print = false) {
+  if (!Array.isArray(x.table) || !x.table.length) return '';
+  const head = x.table[0], rows = x.table.slice(1);
+  return `<div class="k2r-table-wrap${print ? ' k2r-print-table' : ''}"${print ? '' : ` role="region" aria-label="${esc(x.text)} 세부 기준" tabindex="0"`}>
+    <table class="k2r-rule-table"><caption>세부 기준</caption><thead><tr>${head.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead>
+    <tbody>${rows.map(row => `<tr>${row.map(cell => `<td>${esc(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+}
 function docVisuals(x) {
-  const ok = x.media.filter(q => q[3] === 'ok'), bad = x.media.filter(q => q[3] === 'bad'), etc = x.media.filter(q => q[3] !== 'ok' && q[3] !== 'bad');
-  const list = [...ok, ...bad, ...etc];
-  const pr = x.media.find(q => q[0] === 'prob'), fx = x.media.find(q => q[0] === 'fix');  /* 문제→보완 한 쌍이 있으면 그 둘을 화살표로 먼저 보여줌 */
-  let shown = pr && fx ? [pr, fx] : x.okpair && ok.length >= 2 ? ok.slice(0, 2) : ok.length && bad.length ? [ok[0], bad[0]] :  /* okpair: 정상 2장이 한 세트(예: 양쪽 좁은 면) */ (ok.length + bad.length) >= 2 ? [...ok, ...bad].slice(0, 2) : list.slice(0, 2);
-  const fig = q => { const i = list.indexOf(q); return `<figure class="dfig"><button type="button" class="dph" data-zid="${x.id}" data-zi="${i}" aria-label="${esc(q[2])} 크게 보기"><img src="${q[1]}" alt="${esc(q[2])}" loading="lazy">${MARK(q[3])}</button><figcaption><b class="${kcls(q)}">${q[3] === 'ok' ? '정상' : q[3] === 'bad' ? '불량' : (KIND[q[0]] || [0, '참고'])[1]}</b>${esc(q[2])}</figcaption></figure>`; };
-  if (x.grid) {  /* grid: 사진을 올린 순서대로 여러 장 나란히(true=전부, 숫자=앞에서 N장 + 나머지는 '사진 더 보기') */
-    const g = x.grid === true ? x.media : x.media.slice(0, +x.grid), rest = x.media.length - g.length;
-    return `<div class="dvis dgrid" style="--gn:${g.length}">${g.map(fig).join('')}${rest > 0 ? `<button type="button" class="dmore" data-zid="${x.id}" data-zi="${list.indexOf(x.media[g.length])}">사진 ${rest}장 더 보기</button>` : ''}</div>`;
-  }
-  const model = kind => `<figure class="dfig"><div class="dmodel">${staticVisual(x, kind)}${MARK(kind)}</div><figcaption><b class="${kind === 'ok' ? 'g' : 'r'}">${kind === 'ok' ? '정상' : '불량'}</b>설명용 그림</figcaption></figure>`;
-  const hasModel = !x.nodraw && (!!m3Of(x) || OK_MODEL[x.id]);  // nodraw: 사진 없는 쪽에 설명 그림을 채우지 않음
-  let figs;
-  if (shown.length === 2) figs = shown[0][0] === 'prob' && shown[1][0] === 'fix' ? `${fig(shown[0])}<span class="dfx" aria-hidden="true">→</span>${fig(shown[1])}` : shown.map(fig).join('');
-  else if (shown.length === 1) figs = (hasModel && shown[0][3] === 'bad' ? model('ok') : '') + fig(shown[0]) + (hasModel && shown[0][3] === 'ok' ? model('bad') : '');
-  else figs = hasModel ? model('ok') + model('bad') : '';
-  const more = list.length - shown.length;
-  return figs ? `<div class="dvis">${figs}${more > 0 ? `<button type="button" class="dmore" data-zid="${x.id}" data-zi="${shown.length}">사진 ${more}장 더 보기</button>` : ''}</div>` : '';
+  const {list, shown, rest, correction} = k2rPhotoPlan(x);
+  const fig = q => `<figure class="dfig k2r-photo">
+    <div class="k2r-photo-bar"><b class="${kcls(q)}">${k2rPhotoLabel(q)}</b><span aria-hidden="true">사진 확대 ↗</span></div>
+    <button type="button" class="dph" data-zid="${x.id}" data-zi="${list.indexOf(q)}" aria-haspopup="dialog" aria-label="${esc(k2rPhotoLabel(q) + ' · ' + q[2])} 사진 확대"><img src="${q[1]}" alt="${esc(q[2])}" loading="lazy" decoding="async"></button>
+    <figcaption>${esc(q[2])}</figcaption></figure>`;
+  const more = rest.length ? `<button type="button" class="dmore" data-zid="${x.id}" data-zi="${list.indexOf(rest[0])}" aria-haspopup="dialog">사진 ${rest.length}장 더 보기 <span aria-hidden="true">↗</span></button>` : '';
+  if (x.grid) return shown.length ? `<div class="dvis dgrid k2r-visuals${shown.length === 1 ? ' k2r-single' : ''}" style="--gn:${Math.min(shown.length, 2)}">${shown.map(fig).join('')}${more}</div>` : '';
+  const model = kind => `<figure class="dfig k2r-photo k2r-model"><div class="k2r-photo-bar"><b class="${kind === 'ok' ? 'g' : 'r'}">${kind === 'ok' ? '정상' : '불량'}</b><span>설명용 그림</span></div><div class="dmodel">${staticVisual(x, kind)}</div><figcaption>설명용 그림</figcaption></figure>`;
+  const hasModel = !x.nodraw && (!!m3Of(x) || OK_MODEL[x.id]);
+  let figs = '', count = shown.length;
+  if (shown.length === 2) figs = correction ? `${fig(shown[0])}<span class="k2r-correction-arrow" aria-hidden="true">→</span>${fig(shown[1])}` : shown.map(fig).join('');
+  else if (shown.length === 1) {
+    figs = (hasModel && shown[0][3] === 'bad' ? model('ok') : '') + fig(shown[0]) + (hasModel && shown[0][3] === 'ok' ? model('bad') : '');
+    if (hasModel && ['ok', 'bad'].includes(shown[0][3])) count++;
+  } else if (hasModel) { figs = model('ok') + model('bad'); count = 2; }
+  return figs ? `<div class="dvis k2r-visuals${count === 1 ? ' k2r-single' : ''}${correction ? ' k2r-correction' : ''}">${figs}${more}</div>` : '';
+}
+function k2rStepNav(b, index) {
+  if (b.steps.length < 2) return '';
+  const previous = b.steps[index - 1], next = b.steps[index + 1];
+  return `<nav class="k2r-step-nav" aria-label="작업 단계 이동">
+    ${previous ? `<button type="button" data-flow="${previous.n}" class="k2r-previous"><span>← 이전 단계</span><b>${esc(previous.t)}</b></button>` : '<span class="k2r-nav-placeholder" aria-hidden="true"></span>'}
+    <span class="k2r-step-position">${index + 1} / ${b.steps.length}</span>
+    ${next ? `<button type="button" data-flow="${next.n}" class="k2r-next"><span>다음 단계 →</span><b>${esc(next.t)}</b></button>` : `<button type="button" data-flow="${b.steps[0].n}" class="k2r-restart"><span>처음 단계로 ↑</span><b>포장 순서 다시 보기</b></button>`}</nav>`;
+}
+function k2rFlowHTML(b) {
+  if (b.steps.length < 2) return '';
+  return b.steps.map(s => `<button type="button" data-flow="${s.n}" aria-controls="st-${s.n}"><span class="k2r-flow-number">${String(s.n).padStart(2, '0')}</span><span class="k2r-flow-text"><b>${esc(s.t)}</b><small>${s.items.length}개 기준</small></span><span class="k2r-flow-chevron" aria-hidden="true">→</span></button>`).join('');
 }
 function docHTML(b) {
   let k = 0;
-  return '' +
-   b.steps.map(st => `<section class="dstep" id="st-${st.n}"><header><span class="en">STEP ${st.n}</span><h3>${esc(st.t)}</h3></header>${st.items.map(id => {
-    const x = IT[id]; k++; const vis = docVisuals(x);
-    return `<article class="drow${vis ? '' : ' novis'}" id="r-${id}"><div class="dtxt"><div class="dno">${String(k).padStart(2, '0')}${x.tag ? tag(x.tag) : ''}</div><h4>${esc(x.text)}</h4>
-      ${x.why ? `<p class="dwhy">${rtx(x.why)}</p>` : ''}${x.exc ? `<p>${rtx(x.exc)}</p>` : ''}${x.act ? `<p class="dact">${rtx(x.act)}</p>` : ''}
-      ${x.table && x.table.length ? (() => { const hd = `<tr>${x.table[0].map(h => `<th>${esc(h)}</th>`).join('')}</tr>`, rows = x.table.slice(1), tb = rs => `<table class="dtbl">${hd}${rs.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table>`;
-        return rows.length > 5 ? `<div class="dtbl2">${tb(rows.slice(0, Math.ceil(rows.length / 2)))}${tb(rows.slice(Math.ceil(rows.length / 2)))}</div>` : tb(rows); })() : ''}
-      ${m3Of(x) ? `<button type="button" class="d3d" data-open3d="${id}">돌려보기로 보기 →</button>` : ''}</div>${vis}</article>`;
-   }).join('')}</section>`).join('');
+  return `<div class="k2r-guide">${b.steps.map((st, index) => `<section class="dstep" id="st-${st.n}" aria-labelledby="k2r-step-${st.n}">
+    <header class="k2r-step-head"><span class="k2r-stage">STEP ${String(st.n).padStart(2, '0')}</span><h3 id="k2r-step-${st.n}">${esc(st.t)}</h3><span class="k2r-stage-count">${st.items.length}개 기준</span></header>
+    ${st.items.map(id => {
+      const x = IT[id]; if (!x) return ''; k++; const vis = docVisuals(x);
+      return `<article class="drow${vis ? '' : ' novis'}" id="r-${id}" aria-labelledby="k2r-title-${id}">
+        <header class="k2r-rule-head"><div class="dno"><span>${String(k).padStart(2, '0')}</span>${k2rRuleTag(x.tag)}</div><h4 id="k2r-title-${id}">${k2rTitle(x.text)}</h4></header>
+        ${vis}<div class="dtxt k2r-rule-copy">
+          ${x.why ? `<section class="k2r-note k2r-explanation"><h5>기준 설명</h5><p>${rtx(x.why)}</p></section>` : ''}
+          ${x.exc ? `<section class="k2r-note k2r-caution"><h5>조건·주의사항</h5><p>${rtx(x.exc)}</p></section>` : ''}
+          ${x.act ? `<section class="k2r-note k2r-action"><h5>작업·대응 안내</h5><p>${rtx(x.act)}</p></section>` : ''}
+          ${k2rTable(x)}
+          ${m3Of(x) ? `<button type="button" class="d3d" data-open3d="${id}" aria-haspopup="dialog">포장 모형 돌려보기 <span aria-hidden="true">↗</span></button>` : ''}
+        </div></article>`;
+    }).join('')}${k2rStepNav(b, index)}</section>`).join('')}</div>`;
 }
+/* K2R_DETAILS_END */
 /* 돌려보기 창 (상세 보드 없이 3D 모형만 띄움) */
 let M3ID = null;
 function m3Show(id) {
@@ -1067,23 +1335,37 @@ document.addEventListener('click', e => {
   const o3 = e.target.closest('[data-open3d]'); if (o3) { m3Show(o3.dataset.open3d); return; }
 });
 
-/* 첫 화면: 사진 배너 아래 남색 메뉴 줄. 누르면 아래로 세부 메뉴가 펼쳐짐 */
-let HOPEN = -1;
-function reserveHdrop() { const w = $('#hdwrap'), d = $('#hdrop'); if (!w || $('#home').hidden) return; if (matchMedia('(max-width:900px)').matches) { w.style.removeProperty('--hdres'); return; }
-  const keep = HOPEN; d.style.transition = 'none'; let mx = 0;
-  CATS.forEach((c, i) => { HOPEN = i; renderHbar(true); d.querySelectorAll('.hdc').forEach(x => { x.style.animation = 'none'; x.style.opacity = 1; }); mx = Math.max(mx, d.getBoundingClientRect().height, $('#hdin').scrollHeight); });
-  HOPEN = keep; renderHbar(true); void d.offsetHeight; requestAnimationFrame(() => { d.style.transition = ''; }); w.style.setProperty('--hdres', Math.ceil(mx) + 2 + 'px'); }
-window.addEventListener('resize', () => { if (!$('#home').hidden) reserveHdrop(); });
+/* 첫 화면: 상품별 기준으로 바로 이동. 규칙 데이터와 검색 엔진은 기존 모델 사용. */
+let HOPEN = -1; // 기존 홈 메뉴 관련 호출과의 호환을 유지합니다.
+function reserveHdrop() {} // 접히는 홈 메뉴를 제거하여 높이 예약이 필요하지 않습니다.
 function renderHbar() {
-  $('#hbar').style.setProperty('--hn', CATS.length);  /* 큰 메뉴 개수만큼 칸 나눔 */
-  $('#hbar').innerHTML = CATS.map((c, i) => `<button type="button" class="hb${i === HOPEN ? ' on' : ''}" data-hb="${i}" aria-expanded="${i === HOPEN}" aria-controls="hdrop">
-    <span class="hn">0${i + 1}</span><b>${esc(c.name)}</b><small>${menuPages(c).map(p => esc(p.tab)).join(' · ')}</small><i class="hc" aria-hidden="true"></i></button>`).join('');
-  const d = $('#hdrop'), c = CATS[HOPEN];
-  d.classList.toggle('is-open', !!c); $('#hbar').classList.toggle('dd', !!c);  // 하위 메뉴가 열리면 메뉴 바 아래 모서리를 각지게 해서 패널과 이어지게
-  if (c) $('#hdin').innerHTML = `<div class="hdh"><span class="en">${esc(c.en || '')}</span><h2>${esc(c.name)}</h2><p>${esc(c.desc || '')}</p></div><div class="hdg">${menuPages(c).map((p, k) => `<button type="button" class="hdc" data-go="${p.id}" style="--d:${k * 45}ms"><span class="en">0${k + 1}</span><b>${esc(p.tab)}</b><small>${esc(GRP[p.id] ? catPages(c.name).filter(x => GRP[x.id] === GRP[p.id]).map(x => GTAB[x.id] || x.tab).join(' · ') : (p.desc || ''))}</small><i aria-hidden="true">→</i></button>`).join('')}</div>`;
+  const grid = $('#rdhTypeGrid'); if (!grid) return;
+  const icons = {
+    solid: '<path d="m14 7 5-3h10l5 3 6 3-4 8-5-2v24H17V16l-5 2-4-8z"/><path d="M19 4c0 7 10 7 10 0"/>',
+    assort: '<path d="m6 15 18-9 18 9v23l-18 9L6 38zM6 15l18 9 18-9M24 24v23M15 10l18 9"/><path d="m30 32 6-3"/>',
+    shoes: '<path d="M7 29c5 0 9-3 11-9l5 1 3 7 12 5c3 1 5 4 5 7H5v-7c0-2 1-4 2-4Z"/><path d="M5 35h38M23 27l5-3M27 30l5-3M11 28l3 7"/>',
+    acc: '<rect x="11" y="12" width="26" height="32" rx="8"/><path d="M19 12V8c0-5 10-5 10 0v4M15 14v8M33 14v8M11 24H7v13h4M37 24h4v13h-4"/><rect x="17" y="27" width="14" height="12" rx="3"/><path d="M18 31h12"/>'
+  };
+  grid.innerHTML = ['solid', 'assort', 'shoes', 'acc'].filter(id => byId[id]).map(id => `<a class="rdh-type-card" href="#b-${id}" data-go="${id}"><svg class="rdh-type-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[id]}</svg><strong>${esc(byId[id].tab)}</strong><svg class="rdh-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>`).join('');
 }
-document.addEventListener('click', e => { const h = e.target.closest('[data-hb]'); if (!h) return; const i = +h.dataset.hb; HOPEN = HOPEN === i ? -1 : i; renderHbar();
-  if (HOPEN >= 0) setTimeout(() => { const r = $('#hdrop').getBoundingClientRect(); if (r.bottom > innerHeight) window.scrollBy({top: Math.min(r.bottom - innerHeight + 24, r.top - 90), behavior: 'smooth'}); }, 380); });
+function rdhCloseMenu() {
+  $('.hd').classList.remove('rdh-menu-open');
+  const b = $('#rdhMenuToggle'); if (b) b.setAttribute('aria-expanded', 'false');
+}
+function rdhToggleMenu() {
+  const header = $('.hd'), b = $('#rdhMenuToggle');
+  const on = !header.classList.contains('rdh-menu-open');
+  header.classList.remove('shut'); header.classList.toggle('rdh-menu-open', on);
+  b.setAttribute('aria-expanded', String(on));
+}
+function rdhSyncChrome() {
+  const home = S.view === 'home';
+  const form = $('#sform'), slot = $(home ? '#rdhHeroSearch' : '#rdhHeaderSearch');
+  if (form && slot && form.parentElement !== slot) slot.appendChild(form);
+  $('#q').placeholder = home ? '어떤 납품 기준을 찾으시나요?' : '규칙 검색';
+  $('#res').classList.remove('show');
+  rdhCloseMenu();
+}
 
 /* 센터 안내 · 입고 순서 */
 const INFLOW = [
@@ -1224,7 +1506,8 @@ function renderBoard() {
   $('#extra').insertAdjacentHTML('afterbegin', gtabsHTML(b)); if (b.layout === '박스') bindBox();
   const noBoard = !b.steps.length || b.layout === '슬라이드'; document.querySelector('.lay').hidden = noBoard;
   if (noBoard) { $('#flow').innerHTML = ''; $('#cards').innerHTML = ''; $('#pnl').innerHTML = ''; return; }
-  $('#flow').innerHTML = b.steps.length > 1 ? b.steps.map((s, i) => `${i ? '<span class="fa" aria-hidden="true"></span>' : ''}<button type="button" data-flow="${s.n}"><span class="en">STEP 0${s.n}</span><b>${esc(s.t)}</b><small>${s.items.length}개 기준</small></button>`).join('') : '';
+  $('#flow').classList.add('k2r-flow');
+  $('#flow').innerHTML = k2rFlowHTML(b);
   const lay = document.querySelector('.lay'), doc = S.vmode === 'doc';
   lay.classList.toggle('doc', doc);
   if (doc) { $('#cards').style.gridTemplateColumns = ''; $('#cards').innerHTML = docHTML(b); $('#pnl').innerHTML = ''; return; }
@@ -1655,13 +1938,16 @@ function printSheet(b) {
    <div class="ph-m" style="grid-template-columns:${b.steps.map(() => `${per}fr`).join(' ')}">${b.steps.map(st => `<section><span class="en">STEP 0${st.n}</span><h3>${esc(st.t)}</h3>${st.art ? `<div class="ph-a">${st.art}</div>` : ''}<ul style="column-count:${per};column-fill:${per > 1 ? 'balance' : 'auto'}">${st.items.map(id => { const x = IT[id]; if (!x) return ''; return `<li>${esc(x.text)}${x.why ? `<small>이유: ${rtx(x.why)}</small>` : ''}${x.tag ? `<small>${tag(x.tag)}</small>` : ''}</li>`; }).join('')}</ul></section>`).join('')}</div>
    <div class="ph-f"><span>사진과 자세한 안내는 납품 가이드 사이트에서 확인하세요 · sujan0326-cloud.github.io/partner-guide</span><span>K2 KOREA · YEOJU LOGISTICS CENTER</span></div></section>`;
 }
-function printDocSheet(b) {  /* 세로형: 사진 포함, 페이지가 이어서 흐름 */
+function printDocSheet(b) {  /* 세로형: 원문 표와 화면에 우선 표시하는 사진을 포함 */
   let k = 0;
-  const pics = x => { const ok = x.media.filter(q => q[3] === 'ok'), bad = x.media.filter(q => q[3] === 'bad'); const sh = ok.length && bad.length ? [ok[0], bad[0]] : [...ok, ...bad, ...x.media.filter(q => q[3] !== 'ok' && q[3] !== 'bad')].slice(0, 2);
-    return sh.map(q => `<figure><div class="pdi"><img src="${q[1]}" alt=""></div><figcaption><b class="${kcls(q)}">${q[3] === 'ok' ? '정상' : q[3] === 'bad' ? '불량' : (KIND[q[0]] || [0, '참고'])[1]}</b>${esc(q[2])}</figcaption></figure>`).join(''); };
-  return `<section class="pd"><div class="pdh"><img src="${$('.logo .d').src}" alt="K2 KOREA"><div><span>K2 협력사 납품 가이드 · ${esc(b.cat)}</span><h1>${esc(b.title)}</h1></div></div>
-   ${b.steps.map(st => `<div class="pds"><h2><span>STEP 0${st.n}</span>${esc(st.t)}</h2>${st.items.map(id => { const x = IT[id]; if (!x) return ''; k++; const ph = pics(x);
-     return `<article class="pdr${ph ? '' : ' np'}"><div class="pdt"><div class="pdn">${String(k).padStart(2, '0')}${x.tag ? ' ' + tag(x.tag) : ''}</div><h3>${esc(x.text)}</h3>${x.why ? `<p><b>이유</b> ${rtx(x.why)}</p>` : ''}${x.exc ? `<p>${rtx(x.exc)}</p>` : ''}${x.act ? `<p><b>대응</b> ${rtx(x.act)}</p>` : ''}</div>${ph ? `<div class="pdp">${ph}</div>` : ''}</article>`; }).join('')}</div>`).join('')}</section>`;
+  const pics = x => k2rPhotoPlan(x).shown.map(q => `<figure><div class="pdi"><img src="${q[1]}" alt="${esc(q[2])}"></div><figcaption><b class="${kcls(q)}">${k2rPhotoLabel(q)}</b>${esc(q[2])}</figcaption></figure>`).join('');
+  return `<section class="pd k2r-print"><div class="pdh"><img src="${$('.logo .d').src}" alt="K2 KOREA"><div><span>K2 협력사 납품 가이드 · ${esc(b.cat)}</span><h1>${esc(b.title)}</h1></div></div>
+    ${b.steps.map(st => `<div class="pds"><h2><span>STEP ${String(st.n).padStart(2, '0')}</span>${esc(st.t)}</h2>${st.items.map(id => {
+      const x = IT[id]; if (!x) return ''; k++; const ph = pics(x);
+      return `<article class="pdr${ph ? '' : ' np'}"><div class="pdt"><div class="pdn">${String(k).padStart(2, '0')}${x.tag ? ' ' + k2rRuleTag(x.tag) : ''}</div><h3>${esc(x.text)}</h3>
+        ${x.why ? `<p><b>기준 설명</b> ${rtx(x.why)}</p>` : ''}${x.exc ? `<p><b>조건·주의사항</b> ${rtx(x.exc)}</p>` : ''}${x.act ? `<p><b>작업·대응 안내</b> ${rtx(x.act)}</p>` : ''}</div>
+        ${ph ? `<div class="pdp">${ph}</div>` : ''}${k2rTable(x, true)}</article>`;
+    }).join('')}</div>`).join('')}</section>`;
 }
 function printFirstSheet() {  /* 납품 가이드(처음 납품 체크리스트) 한 장 인쇄 */
   return `<section class="pd"><div class="pdh"><img src="${$('.logo .d').src}" alt="K2 KOREA"><div><span>K2 협력사 납품 가이드 · 센터 안내</span><h1>처음 납품하시나요? · 납품 가이드</h1></div></div>
@@ -1723,6 +2009,7 @@ document.addEventListener('click', e => {
   if (t.dataset.hit) { pick(+t.dataset.hit); return; }
   switch (t.id) {
     case 'goHome': case 'goHome2': go('home'); break;
+    case 'rdhMenuToggle': rdhToggleMenu(); break;
     case 'moreBtn': S.more = !S.more; renderPanel(); break;
     case 'shot': case 'zoomBtn': lbShow(); break;
     case 'lbPrev': lbStep(-1); break; case 'lbNext': lbStep(1); break; case 'lbClose': lbClose(); break;
@@ -1734,7 +2021,7 @@ document.addEventListener('click', e => {
     case 'copyAddr': (async () => { try { await navigator.clipboard.writeText(CENTERS[cIdx].addr || ''); toast('도로명 주소를 복사했습니다.'); } catch (err) { toast('복사가 막혀 있습니다. 브라우저에서 사이트 파일을 열면 복사됩니다.'); } })(); break;
     case 'toRules': go('onsite'); break;  // 방문 전 규칙은 납품 시 주의사항 페이지에 있음
     case 'askBtn': toast('질문하기는 기존 사이트의 납품 길잡이(챗봇)를 연결할 자리입니다.'); break;
-    case 'printBtn': PSEL = null; printOpen(); break;
+    case 'printBtn': case 'rdhMenuPrint': rdhCloseMenu(); PSEL = null; printOpen(); break;
     case 'printThis': { const P = $('#print'); P.className = 'doc'; P.innerHTML = printDocSheet(byId[S.view]); setTimeout(() => { try { window.print(); } catch (err) { toast('이 화면에서는 인쇄가 막혀 있습니다.'); } }, 120); break; }
     case 'printFirst': { const P = $('#print'); P.className = 'doc'; P.innerHTML = printFirstSheet(); setTimeout(() => { try { window.print(); } catch (err) { toast('이 화면에서는 인쇄가 막혀 있습니다.'); } }, 120); break; }
   }
@@ -1751,7 +2038,7 @@ const onForm = e => {
 };
 document.addEventListener('input', onForm); document.addEventListener('change', onForm);
 $('#q').addEventListener('focus', search);
-$('#sform').addEventListener('submit', e => { e.preventDefault(); pick(kSel >= 0 ? kSel : 0); });
+$('#sform').addEventListener('submit', e => { e.preventDefault(); if (!$('#q').value.trim()) { $('#q').focus(); search(); return; } if (hits.length) pick(kSel >= 0 ? kSel : 0); else { $('#q').focus(); search(); } });
 $('#q').addEventListener('keydown', e => {
   if (!hits.length) return;
   if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); kSel = (kSel + (e.key === 'ArrowDown' ? 1 : -1) + hits.length) % hits.length; document.querySelectorAll('.res button').forEach((x, i) => x.classList.toggle('k', i === kSel)); }
@@ -1761,7 +2048,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') { const r = 
   const sk = e.target.closest && e.target.closest('.slides .slide'); if (sk && e.target === sk && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); svK = +sk.dataset.k; svShow(); return; }
   const pk = e.target.closest && e.target.closest('[data-pn]'); if (pk && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); const [g, d] = pk.dataset.pn.split(':'); pairStep(g, +d); return; }
   if ($('#lb').classList.contains('show')) { if (e.key === 'Escape') lbClose(); if (e.key === 'ArrowLeft') lbStep(-1); if (e.key === 'ArrowRight') lbStep(1); return; }
-  if (e.key === 'Escape') { closeSheet(); $('#res').classList.remove('show'); }
+  if (e.key === 'Escape') { closeSheet(); $('#res').classList.remove('show'); if ($('.hd').classList.contains('rdh-menu-open')) { rdhCloseMenu(); $('#rdhMenuToggle').focus(); } }
 });
 window.addEventListener('hashchange', () => route());
 /* close the dropdown after a menu pick; it opens again once the pointer leaves and comes back */
@@ -1782,3 +2069,4 @@ build(BASE); renderChrome(); route(); loadSheet();
 </script>
 </body>
 </html>
+
