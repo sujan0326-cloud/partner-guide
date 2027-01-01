@@ -1018,6 +1018,28 @@ function parseCSV(t) {
   if (cell || row.length) { row.push(cell); rows.push(row); }
   const h = rows.shift() || []; return rows.filter(r => r.some(v => v.trim())).map(r => Object.fromEntries(h.map((k, i) => [k.trim(), (r[i] || '').trim()])));
 }
+// Older site sheets predate the shoe-tag step and several first-delivery destinations.
+function restoreFirstDeliveryPages(model) {
+  const after = [['first', 'location'], ['ctag', 'cpoly'], ['clabel', 'cbox'], ['tagin', 'rfix']];
+  for (const [id, anchor] of after) {
+    if (model.pages.some(page => page.id === id)) continue;
+    const index = model.pages.findIndex(page => page.id === anchor);
+    const original = BASE.pages.find(page => page.id === id);
+    if (index >= 0 && original) {
+      model.pages.splice(index + 1, 0, {...original, cat: model.pages[index].cat});
+    }
+  }
+}
+function restoreShoeTagStep(model, original, ids) {
+  const shoes = model.pages.find(page => page.id === 'shoes');
+  if (!shoes || !original) return;
+  const existing = new Set(shoes.steps.flatMap(step => step.items));
+  const missing = ids.filter(id => !existing.has(id));
+  if (!missing.length) return;
+  const step = shoes.steps.find(step => step.t === original.t || step.items.some(id => ids.includes(id)));
+  if (step) step.items.push(...missing);
+  else shoes.steps.unshift({...original, items: missing});
+}
 async function loadSheet() {
   if (!SHEET_ID) return;
   const tab = n => fetch(`https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&headers=1&sheet=${encodeURIComponent(n)}`).then(r => { if (!r.ok) throw 0; return r.text(); }).then(parseCSV);
@@ -1031,8 +1053,17 @@ async function loadSheet() {
       items[id] = ref ? {ref} :
       {text: r['문장'], topic: r['주제'], hide: /^y/i.test(r['숨김'] || ''), okpair: /^y/i.test(r['정상 2장 세트'] || ''), grid: /^y/i.test(r['사진 모두 표시'] || '') || (+r['사진 모두 표시'] > 0 ? +r['사진 모두 표시'] : false), tag: r['표시'], rid: r['규칙번호'], why: r['이유'], exc: r['예외·주의'], act: r['확인·대응'], source: r['근거'],
        table: (r['표'] || '').split('\n').filter(Boolean).map(l => l.split('|').map(c => c.trim())), nophoto: /^y/i.test(r['사진 없이 글로 충분']), nodraw: /^y/i.test(r['설명 그림 안 씀'] || ''), todo: r['필요한 사진'], media: []}; });
+    const tagStep = BASE.pages.find(page => page.id === 'shoes')?.steps.find(step => step.items.includes('h0a'));
+    const tagIds = tagStep?.items || [];
+    for (const id of tagIds) {
+      if (!items[id]) items[id] = {...BASE.items[id], media: []};
+    }
     const pseen = new Set();
     ph.sort(by('순서')).forEach(r => { const x = items[r['항목ID']], k = r['항목ID'] + '|' + r['파일']; if (pseen.has(k)) return; pseen.add(k); if (x && x.media) x.media.push([r['종류'], r['파일'], r['설명']]); });
+    for (const id of tagIds) {
+      const rule = items[id];
+      if (!rule.ref && !rule.nophoto && !rule.media.length) rule.media = BASE.items[id].media;
+    }
     const M = {synonyms: sy.length ? sy.map(r => r['같은 뜻 낱말']).filter(Boolean) : BASE.synonyms,
       faq: fq.length ? fq.sort(by('순서')).map(r => ({q: r['질문'], to: r['연결']})).filter(f => f.q && f.to) : BASE.faq,
       topics: tp.length ? tp.sort(by('순서')).map(r => r['주제']).filter(Boolean) : BASE.topics,
@@ -1040,8 +1071,10 @@ async function loadSheet() {
       pages: pg.sort(by('순서')).map(r => { const id = r['페이지ID'];
         return {cat: r['큰 메뉴'], sub: r['작은 메뉴'], id, title: r['페이지 제목'], desc: r['한 줄 설명'], en: r['영문 라벨'], layout: r['모양'] || '기본', topic: r['자동 모음 주제'] || '',
           steps: st.filter(x => x['페이지ID'] === id).map(x => ({n: String(x['단계']).replace(/\.0$/, ''), t: x['단계 제목'], hide: /^y/i.test(x['숨김'] || '')})).sort((a, b) => +a.n - +b.n)
-            .map(s => ({n: s.n, t: s.t, art: art(id, s.n), items: it.filter(x => x['페이지ID'] === id && String(x['단계']).replace(/\.0$/, '') === s.n).sort(by('순서')).map(x => x['항목ID'])}))}; }),
+            .map(s => ({n: s.n, t: s.t, hide: s.hide, art: art(id, s.n), items: it.filter(x => x['페이지ID'] === id && String(x['단계']).replace(/\.0$/, '') === s.n).sort(by('순서')).map(x => x['항목ID'])}))}; }),
       items, centers: ce.map((r, i) => { const d = (BASE.centers || []).find(x => x.id === r['센터ID']) || (BASE.centers || [])[i] || {}; return {id: r['센터ID'], name: r['센터 이름'] || d.name, addr: r['도로명 주소'] || d.addr || '', jibun: r['지번 주소'] || d.jibun || '', kinds: r['입고 가능 복종'] || d.kinds || '', map: r['지도 링크'] || d.map || ''}; })};
+    restoreFirstDeliveryPages(M);
+    restoreShoeTagStep(M, tagStep, tagIds);
     build(M); renderChrome(); route();
   } catch (e) { /* keep built-in content */ }
 }
