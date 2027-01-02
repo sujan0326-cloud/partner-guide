@@ -919,7 +919,29 @@ body.inb .rdh-menu-toggle{color:#fff;border-color:#788399}
 @media (prefers-reduced-motion:reduce){.k2r-guide *,#flow.k2r-flow *{scroll-behavior:auto!important;transition:none!important}}
 /* K2R_DETAILS_CSS_END */
 </style>
-</head>
+<style>
+.guide-source{max-width:1440px;margin:auto;padding:9px clamp(20px,5.4vw,88px);display:flex;align-items:center;gap:14px;border-bottom:1px solid #dce3ea;color:#32465c;background:white;font-size:14px}.guide-source>div{display:flex;align-items:center;flex-wrap:wrap;gap:4px 16px}.guide-source strong:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#76859a;margin-right:8px}.guide-source[data-state=connected] strong:before{background:#15803d}.guide-source[data-state=offline] strong:before,.guide-source[data-state=partial] strong:before{background:#b45309}.guide-source small{font-size:14px}.guide-source button{padding:6px 12px;border:1px solid #bbc8d2;background:white;color:#17263c;cursor:pointer}.guide-source [hidden]{display:none}
+#rdhTypeGrid,.assort-overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.product-choice{display:flex;gap:18px;align-items:center;border:1px solid #d9e1e8;border-top:3px solid #28405c;padding:22px;background:white;color:#17263c}.product-choice h3{font-size:22px;margin:0 0 6px}.product-choice nav{display:flex;gap:14px;flex-wrap:wrap}.product-choice a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:16px;color:#174c84}.product-choice a:hover{text-decoration:underline}.assort-overview{margin:0 0 32px}.assort-overview button{text-align:left;color:#17263c;background:#f1f5f8;border:0;border-left:3px solid #4c7187;padding:16px;cursor:pointer}.assort-overview small{display:block;font-size:14px;margin-bottom:6px;color:#465b70}.assort-overview b{font-size:17px}.k2r-guide .dfig figcaption{font-size:14px;color:#384c60}.guide-edition{font-size:9pt;color:#33465a;margin:0 0 2mm}
+@media(max-width:760px){#rdhTypeGrid,.assort-overview{grid-template-columns:1fr;gap:8px}.product-choice{padding:12px 18px}.product-choice h3{font-size:18px;margin:0}.guide-source{justify-content:space-between}.guide-source button{min-height:44px;flex-shrink:0}.assort-overview button{padding:10px 14px}.rdh-menu-open .rdh-menu-print{min-height:44px}}
+@media print{.guide-source{display:none!important}#print .guide-appendix{padding:8mm 12mm;break-before:page;break-after:page}#print .guide-appendix:last-child{break-after:auto}#print .guide-appendix .pd{page:auto}}
+</style><style>
+.photo-shortcuts{margin:0 0 32px;padding:24px clamp(14px,2vw,28px);background:#f0f3f3;border:1px solid #d6dddd;border-radius:10px;color:#192c35}
+.photo-shortcuts h3{font-size:20px;margin:0 0 16px;font-weight:700}
+.photo-shortcuts>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.photo-shortcuts button{display:flex;align-items:center;gap:14px;padding:6px 14px 6px 6px;min-height:76px;border:1px solid #d4dddf;border-radius:6px;background:white;color:#192d37;cursor:pointer;text-align:left;font:600 16px/1.45 inherit;font-family:inherit;font-size:16px;font-weight:650}
+.photo-shortcuts img{width:80px;height:64px;object-fit:contain;background:#f7f8f8;border-radius:3px}
+.photo-shortcuts i{margin-left:auto;font-style:normal;color:#45605b}.photo-shortcuts button:hover,.photo-shortcuts button:focus-visible{border-color:#406458;outline:2px solid #406458;outline-offset:1px}
+.field-guide .k2r-step-head{background:#203242;color:white;margin:0 calc(-1 * clamp(22px,2.4vw,40px));padding:16px clamp(22px,2.4vw,40px);border:0}
+.field-guide .k2r-step-head h3,.field-guide .k2r-stage-count{color:white}
+.field-guide .k2r-stage{background:transparent;color:#deeae6;border:1px solid #8baba2}
+.field-guide .drow:not(.novis){grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);grid-template-rows:auto 1fr}
+.field-guide .drow:not(.novis) .k2r-rule-head{grid-column:2}.field-guide .drow:not(.novis) .k2r-rule-copy{grid-column:2}
+.field-guide .drow .k2r-visuals{grid-column:1;grid-row:1/3}.field-guide .k2r-photo{background:#f7f8f8;border:1px solid #dce2e3;border-radius:8px;overflow:hidden}
+.field-guide .k2r-photo-bar{padding:7px 10px;margin:0;background:white}.field-guide .k2r-photo .dph{background:#f8f9f9;height:clamp(190px,19vw,310px);aspect-ratio:auto;border:0;border-radius:0;padding:6px}
+.field-guide .dfig figcaption,.field-guide .dgrid .dfig figcaption{background:white;margin:0;padding:9px 12px;color:#25373b;font-size:15px}
+@media(max-width:800px){.photo-shortcuts>div{grid-template-columns:repeat(2,minmax(0,1fr))}.photo-shortcuts button{gap:6px;padding:4px;min-height:55px;font-size:14px}.photo-shortcuts img{width:44px;height:44px}.photo-shortcuts i{display:none}.field-guide .drow:not(.novis){display:flex;flex-direction:column;gap:16px}.field-guide .drow>*{width:100%}.field-guide .drow .k2r-visuals{grid-template-columns:minmax(0,1fr);max-width:none}.field-guide .k2r-photo .dph{height:235px}.field-guide .k2r-step-head{margin:0;padding:14px}.field-guide .k2r-step-head h3{font-size:19px}}
+@media print{#print .pdp figure{break-inside:avoid}#print .pdi img{object-fit:contain}#print .pdt p{color:#25343a}}
+</style></head>
 <body>
 <header class="hd"><div class="wrap">
  <button class="logo" type="button" id="goHome" aria-label="처음 화면으로"><img class="d" src="__LOGO_D__" alt="K2 KOREA"><img class="w" src="__LOGO_W__" alt="K2 KOREA"></button>
@@ -933,6 +955,7 @@ body.inb .rdh-menu-toggle{color:#fff;border-color:#788399}
  <button class="rdh-menu-toggle" id="rdhMenuToggle" type="button" aria-label="전체 메뉴" aria-expanded="false" aria-controls="gnb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
 </div></header>
 
+<section id="guideSource" class="guide-source" aria-label="적용 자료"><div role="status"><strong></strong><small></small></div><button type="button" hidden>다시 연결</button></section>
 <main id="home">
  <section class="rdh-hero" aria-labelledby="rdhTitle">
   <img id="heroImg" src="" alt="산 능선과 숲을 바라보는 등산객" fetchpriority="high" decoding="async">
@@ -945,7 +968,7 @@ body.inb .rdh-menu-toggle{color:#fff;border-color:#788399}
  </section>
  <div class="rdh-home-content">
   <section aria-labelledby="rdhTypeTitle">
-   <div class="rdh-section-head"><div><h2 id="rdhTypeTitle">상품별 포장 기준</h2><p>납품할 상품을 선택하세요.</p></div><a class="rdh-text-link" href="#b-ptypes" data-go="ptypes">포장 유형 비교 <span aria-hidden="true">→</span></a></div>
+   <div class="rdh-section-head"><div><h2 id="rdhTypeTitle">어떤 상품을 납품하시나요?</h2></div><a class="rdh-text-link" href="#b-ptypes" data-go="ptypes">포장 유형 비교 <span aria-hidden="true">→</span></a></div>
    <div class="rdh-type-grid" id="rdhTypeGrid"></div>
   </section>
   <div class="rdh-start"><div class="rdh-start-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 3h11l3 3v15H5zM15 3v4h4M8 11h8M8 15h8"/></svg><div><strong>처음 납품하시나요?</strong><span>준비 순서부터 차근차근 확인하세요.</span></div></div><a class="rdh-text-link" href="#b-first" data-go="first">납품 가이드 <span aria-hidden="true">→</span></a></div>
@@ -964,7 +987,7 @@ body.inb .rdh-menu-toggle{color:#fff;border-color:#788399}
  </div></section>
 </main>
 
-<footer class="foot"><div class="wrap"><div><img src="__LOGO_W__" alt="K2 KOREA">물류센터 협력사 납품가이드 · 기준: 물류납품규칙 V1.4 및 기존 작성 시안(최신 승인본 아님)<br>설명 그림은 실제 승인 도안이 아닙니다. 수량·규격은 해당 상품의 지정 정보로 확인하세요.</div><div style="font-family:var(--en);letter-spacing:1px">K2 KOREA · YEOJU LOGISTICS CENTER</div></div></footer>
+<footer class="foot"><div class="wrap"><div><img src="__LOGO_W__" alt="K2 KOREA">여주 물류센터 협력사 납품가이드<br>설명 그림은 실제 승인 도안이 아닙니다. 수량·규격은 해당 상품의 지정 정보로 확인하세요.</div><div style="font-family:var(--en);letter-spacing:1px">K2 KOREA · YEOJU LOGISTICS CENTER</div></div></footer>
 
 <div class="dim" id="dim"></div>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="사진 크게 보기"><button class="cl" type="button" id="lbClose" aria-label="닫기"><svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><path d="M7 7l26 26M33 7L7 33" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button><div id="lbBody" style="display:contents"></div></div>
@@ -1040,12 +1063,69 @@ function restoreShoeTagStep(model, original, ids) {
   if (step) step.items.push(...missing);
   else shoes.steps.unshift({...original, items: missing});
 }
+function reconcileSheet(model) {
+  const recovered = new Set(['c1h','a2f','a3e','s4b07','s4b08','a2g','a4x6','h4x6','a4x4','h4x4','a4x7','h4x7','a4x8','h4x8','c2c','a3d']);
+  for (const basePage of BASE.pages) {
+    const page = model.pages.find(p=>p.id===basePage.id);
+    if (!page) continue;
+    if(page.id==='rclose' && page.desc.includes('17시')) page.desc=basePage.desc;
+    for(const baseStep of basePage.steps){
+      const step=page.steps.find(s=>s.t===baseStep.t)||page.steps.find(s=>s.items.some(id=>baseStep.items.includes(id)));
+      if(!step) continue;
+      if(baseStep.hide) step.hide=true;
+      for(const [i,id] of baseStep.items.entries()){
+        if(!recovered.has(id))continue;
+        if(!model.items[id])model.items[id]=structuredClone(BASE.items[id]);
+        if(page.steps.some(s=>s.items.includes(id)))continue;
+        const next=baseStep.items.slice(i+1).find(k=>step.items.includes(k));
+        step.items.splice(next?step.items.indexOf(next):step.items.length,0,id);
+      }
+    }
+  }
+  for(const [id,rule] of Object.entries(model.items)){
+    const original=BASE.items[id];if(!original)continue;
+    if(original.hide)rule.hide=true;
+    for(const [field,old] of Object.entries(BASE.sheetLegacyValues[id]||{})){
+      if(JSON.stringify(rule[field])===JSON.stringify(old))rule[field]=original[field];
+    }
+  }
+  const merge=(a,b)=>[...a,...b.filter(m=>!a.some(q=>q[1]===m[1]))];
+  for(const id of ['h0a','h0b','h0c','h0d','h0e','h0f']){
+    const r=model.items[id];if(r&&!r.ref&&!r.nophoto)r.media=merge(r.media,BASE.items[id].media);
+  }
+  if(model.items.a2g?.media)model.items.a2g.media=merge(model.items.a2g.media,model.items.a2c?.media||[]);
+  for(const id of ['s1a','s4b04','a1b','a1c','a1d']){
+    const r=model.items[id];if(r?.media)r.media=merge(BASE.items[id].media,r.media);
+  }
+  if(model.items.s1g?.media && !model.items.s1g.media.length) {
+    model.items.s1g.media=BASE.items.s1g.media;
+    model.items.s1g.nodraw=true;
+  }
+  if(model.items.s3b07)Object.assign(model.items.s3b07,{media:[],nodraw:true,todo:''});
+}
+let sheetState='loading', revision='';
+const sourceLabels={loading:'시트 연결 확인 중 · 저장본 표시',connected:'시트 연결됨 · 사이트 보완 포함',partial:'시트 연결됨 · 보조 메뉴 일부 저장본 적용',offline:'시트 연결 실패 · 저장본 적용',local:'사이트 저장본 적용'};
+function updateRevision(){
+  const payload=JSON.stringify([B.map(b=>[b.id,b.title,b.steps.map(s=>[s.t,s.items])]),Object.keys(IT).sort().map(id=>{const x=IT[id];return [id,x.text,x.why,x.exc,x.act,x.tag,x.table,x.media]})]);
+  let sum=2166136261;
+  for(let i=0;i<payload.length;i++)sum=Math.imul(sum^payload.charCodeAt(i),16777619);
+  revision='G27.01-'+(sum>>>0).toString(16).toUpperCase().padStart(8,'0');
+}
+function showSource(state){
+  sheetState=state;
+  const node=document.getElementById('guideSource');node.dataset.state=state;
+  node.querySelector('strong').textContent=sourceLabels[state];
+  node.querySelector('small').textContent='자료판 '+revision+' · 승인 버전·시행일 미등록';
+  node.querySelector('button').hidden=!['partial','offline'].includes(state);
+}
+function printSource(){return esc(sourceLabels[sheetState]+' · 자료판 '+revision+' · 승인 버전·시행일 미등록 · 출력 '+new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul'}).format(new Date()));}
 async function loadSheet() {
-  if (!SHEET_ID) return;
-  const tab = n => fetch(`https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&headers=1&sheet=${encodeURIComponent(n)}`).then(r => { if (!r.ok) throw 0; return r.text(); }).then(parseCSV);
+  if (!SHEET_ID) {showSource('local');return;}
+  showSource('loading');let partial=false;
+  const tab = n => fetch(`https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&headers=1&sheet=${encodeURIComponent(n)}`, {signal: AbortSignal.timeout(15000),cache:"no-store"}).then(r => { if (!r.ok) throw 0; return r.text(); }).then(parseCSV);
   try {
-    const [cm, pg, st, it, ph, ce, tp, sy, fq] = await Promise.all([...['큰 메뉴', '페이지', '단계', '항목', '사진', '센터'].map(tab), ...['주제', '검색어', '자주 묻는 질문'].map(n => tab(n).catch(() => []))]);
-    if (!pg.length || !it.length) return;
+    const [cm, pg, st, it, ph, ce, tp, sy, fq] = await Promise.all([...['큰 메뉴', '페이지', '단계', '항목', '사진', '센터'].map(tab), ...['주제', '검색어', '자주 묻는 질문'].map(n => tab(n).catch(() => {partial=true;return [];}))]);
+    if (!cm.some(r=>r['큰 메뉴'])||!pg.some(r=>r['페이지ID']==='shoes')||!st.some(r=>r['단계 제목'])||!it.some(r=>r['항목ID']&&r['문장'])||!ph.some(r=>r['파일'])||!ce.some(r=>r['센터 이름'])) throw new Error('Incomplete guide');
     const by = k => (a, b) => (+a[k] || 0) - (+b[k] || 0);
     const art = (pid, n) => { const p = BASE.pages.find(x => x.id === pid); const s = p && p.steps.find(x => x.n === n); return s ? s.art : ''; };
     const items = {};
@@ -1075,8 +1155,8 @@ async function loadSheet() {
       items, centers: ce.map((r, i) => { const d = (BASE.centers || []).find(x => x.id === r['센터ID']) || (BASE.centers || [])[i] || {}; return {id: r['센터ID'], name: r['센터 이름'] || d.name, addr: r['도로명 주소'] || d.addr || '', jibun: r['지번 주소'] || d.jibun || '', kinds: r['입고 가능 복종'] || d.kinds || '', map: r['지도 링크'] || d.map || ''}; })};
     restoreFirstDeliveryPages(M);
     restoreShoeTagStep(M, tagStep, tagIds);
-    build(M); renderChrome(); route();
-  } catch (e) { /* keep built-in content */ }
+    reconcileSheet(M); build(M); updateRevision(); showSource(partial?'partial':'connected'); renderChrome(); route();
+  } catch (e) { build(BASE); updateRevision(); showSource('offline'); renderChrome(); route(); }
 }
 const $ = s => document.querySelector(s);
 const norm = s => String(s).toLowerCase().replace(/\s+/g, '');
@@ -1098,7 +1178,7 @@ const grpMembers = b => grpOfPage(b) ? catPages(b.cat).filter(x => grpOfPage(x) 
 function renderChrome() {
   const subOf = c => c.pages.length > 1 ? menuPages(c).map(p => `<a href="#b-${p.id}" data-go="${p.id}">${esc(p.tab)}</a>`).join('')
     : !c.pages[0].steps.length ? `<a href="#b-${c.pages[0].id}" data-go="${c.pages[0].id}">${esc(c.pages[0].tab)}</a>` : c.pages[0].steps.map(s => `<a href="#b-${c.pages[0].id}" data-go="${c.pages[0].id}" data-step="${s.n}">${esc(s.t)}</a>`).join('');
-  $('#gnb').innerHTML = CATS.map(c => `<div class="gi"><a href="#b-${c.pages[0].id}" data-cat="${esc(c.name)}">${esc(c.name)}</a><div class="sub">${subOf(c)}</div></div>`).join('') + '<button type="button" class="rdh-menu-print" id="rdhMenuPrint">납품규칙 인쇄</button>'; fitMenu();
+  $('#gnb').innerHTML = CATS.map(c => `<div class="gi"><a href="#b-${c.pages[0].id}" data-cat="${esc(c.name)}">${esc(c.name)}</a><div class="sub">${subOf(c)}</div></div>`).join('') + '<a class="rdh-menu-print" href="#b-allrules" data-go="allrules">전체 규칙</a><button type="button" class="rdh-menu-print" id="rdhMenuPrint">납품규칙 인쇄</button>'; fitMenu();
   $('#mcat').innerHTML = CATS.map(c => `<a href="#b-${c.pages[0].id}" data-cat="${esc(c.name)}">${esc(c.name)}</a>`).join('');
   $('#heroImg').src = srcOf('home-outdoor-hero.webp');
   renderHbar(); requestAnimationFrame(reserveHdrop); if (document.fonts) document.fonts.ready.then(reserveHdrop);
@@ -1196,9 +1276,7 @@ function rcloseHTML() {
     <table><tr><th>납품 시간대</th><th>예약 가능</th><th>예약 불가</th></tr>${rows.map(r => `<tr><td>${r}</td><td>아니오</td><td class="n">예</td></tr>`).join('')}</table>
     <p>NKIS 입고예약 화면의 예약마감 칸이 <b>아니오</b>면 예약할 수 있고, <b class="n">예</b>면 마감된 시간대입니다.</p></section>`;
   return `<div class="rsv"><div>
-   <section class="rbox"><span class="en">CUT-OFF</span><h2>익일 입고예약은 17시에 마감됩니다</h2>
-    <p class="rlead">매일 <b>17시</b>가 되면 다음 날 입고예약이 모두 <b>예약마감 '예'</b> 상태로 바뀝니다. 17시 이후에는 협력사에서 직접 예약할 수 없으니 미리 예약해 주세요.</p>
-    <div class="rcut"><div><small>당일 17시 전</small><b>협력사에서 직접 예약</b></div><span>17:00</span><div class="x"><small>17시 이후</small><b>소싱 담당자를 통한 추가 예약만 가능</b></div></div>
+   <section class="rbox"><span class="en">CUT-OFF</span><h2>납품일과 시간대별 예약 마감 확인</h2><p class="rlead">배차 전에 NKIS에서 해당 시간대의 예약마감 상태를 확인합니다. 마감된 경우에는 소싱 담당자와 추가 예약을 협의합니다.</p>
     <h3>마감 뒤 추가 예약이 필요할 때</h3>
     <ol class="rsteps">
      <li><i>01</i><b>협력사</b>소싱 담당자에게 추가 예약이 필요하다고 알립니다</li>
@@ -1316,9 +1394,26 @@ function k2rFlowHTML(b) {
   if (b.steps.length < 2) return '';
   return b.steps.map(s => `<button type="button" data-flow="${s.n}" aria-controls="st-${s.n}"><span class="k2r-flow-number">${String(s.n).padStart(2, '0')}</span><span class="k2r-flow-text"><b>${esc(s.t)}</b><small>${s.items.length}개 기준</small></span><span class="k2r-flow-chevron" aria-hidden="true">→</span></button>`).join('');
 }
+// Each shortcut uses the same rule and photo collection as its detail and print view.
+const PHOTO_GUIDES = {
+  solid: {title:'포장 작업별로 보기', links:[['s1a','가격택 방향'],['s2b','접착부 마감'],['s3b06','상단 간지']]},
+  assort: {title:'내 박스에 맞는 구성 찾기', links:[['a1c','일반 구성'],['a1b','두꺼운 팩','fix'],['a1d','마지막 잔량']]},
+  shoes: {title:'신발 모양별 상품택 위치', links:[['h0a','슬리퍼'],['h0b','구멍 있는 뮬'],['h0c','샌들'],['h0d','겨울용 뮬'],['h0e','고리 없는 부츠'],['h0f','고리 있는 부츠']]},
+  acc: {title:'용품별 가격택·바코드 위치', links:[['c1a','캡'],['c1h','햇·벙거지'],['c3c','배낭']]}
+};
+function photoShortcuts(b) {
+  const guide=PHOTO_GUIDES[b.id];
+  if (!guide) return '';
+  const links=guide.links.flatMap(([id,label,kind]) => {
+    if (!stepOf(b,id)) return [];
+    const x=IT[id], q=x.media.find(m=>m[0]===kind)||x.media[0];
+    return [`<button type="button" data-go="${b.id}" data-sel="${id}" aria-controls="r-${id}">${q?`<img src="${esc(q[1])}" alt="" decoding="async">`:''}<span>${esc(label)}</span><i aria-hidden="true">↗</i></button>`];
+  });
+  return links.length?`<nav class="photo-shortcuts" aria-label="${guide.title}"><h3>${guide.title}</h3><div>${links.join('')}</div></nav>`:'';
+}
 function docHTML(b) {
   let k = 0;
-  return `<div class="k2r-guide">${b.steps.map((st, index) => `<section class="dstep" id="st-${st.n}" aria-labelledby="k2r-step-${st.n}">
+  return `<div class="k2r-guide${PHOTO_GUIDES[b.id] ? ' field-guide' : ''}">${photoShortcuts(b)}${b.steps.map((st, index) => `<section class="dstep" id="st-${st.n}" aria-labelledby="k2r-step-${st.n}">
     <header class="k2r-step-head"><span class="k2r-stage">STEP ${String(st.n).padStart(2, '0')}</span><h3 id="k2r-step-${st.n}">${esc(st.t)}</h3><span class="k2r-stage-count">${st.items.length}개 기준</span></header>
     ${st.items.map(id => {
       const x = IT[id]; if (!x) return ''; k++; const vis = docVisuals(x);
@@ -1379,7 +1474,9 @@ function renderHbar() {
     shoes: '<path d="M7 29c5 0 9-3 11-9l5 1 3 7 12 5c3 1 5 4 5 7H5v-7c0-2 1-4 2-4Z"/><path d="M5 35h38M23 27l5-3M27 30l5-3M11 28l3 7"/>',
     acc: '<rect x="11" y="12" width="26" height="32" rx="8"/><path d="M19 12V8c0-5 10-5 10 0v4M15 14v8M33 14v8M11 24H7v13h4M37 24h4v13h-4"/><rect x="17" y="27" width="14" height="12" rx="3"/><path d="M18 31h12"/>'
   };
-  grid.innerHTML = ['solid', 'assort', 'shoes', 'acc'].filter(id => byId[id]).map(id => `<a class="rdh-type-card" href="#b-${id}" data-go="${id}"><svg class="rdh-type-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[id]}</svg><strong>${esc(byId[id].tab)}</strong><svg class="rdh-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>`).join('');
+  const icon=id=>`<svg class="rdh-type-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[id]}</svg>`;
+  const link=(id,label)=>byId[id]?`<a href="#b-${id}" data-go="${id}">${label} <span aria-hidden="true">→</span></a>`:'';
+  grid.innerHTML=[['solid','의류',link('solid','솔리드')+link('assort','아소트')],['shoes','신발',link('shoes','상품택·박스 포장')],['acc','용품',link('acc','모자·배낭·기타 용품')]].filter(x=>x[2]).map(([id,label,links])=>`<article class="product-choice">${icon(id)}<div><h3>${label}</h3><nav aria-label="${label} 포장 기준">${links}</nav></div></article>`).join('');
 }
 function rdhCloseMenu() {
   $('.hd').classList.remove('rdh-menu-open');
@@ -1464,7 +1561,7 @@ const BSC = {normal: {b: '정상 · 양쪽 부착', h: '좁은 면 양쪽,<br>�
 function boxesHTML() {
   const sc = BSC[BX.sc];
   return `<section class="sec2"><header class="sech"><span class="en">BOX SIZE</span><h2>박스 규격</h2><p>용도에 맞는 규격 박스를 사용합니다. 카드를 누르면 크게 볼 수 있습니다.</p></header>
-   <div class="chips" role="tablist"><button type="button" data-btab="out" class="${BX.tab === 'out' ? 'on' : ''}">입고박스 (출고공용)</button><button type="button" data-btab="shoe" class="${BX.tab === 'shoe' ? 'on' : ''}">신발 OUT</button><button type="button" class="tlink" data-go="solid" data-rule="s3b08">아소트·다른 용도 구분 <i aria-hidden="true">→</i></button></div>
+   <div class="chips" role="tablist"><button type="button" data-btab="out" class="${BX.tab === 'out' ? 'on' : ''}">입고박스 (출고공용)</button><button type="button" data-btab="shoe" class="${BX.tab === 'shoe' ? 'on' : ''}">신발 OUT</button><button type="button" class="tlink" data-go="solid" data-sel="s3b01">아소트·다른 용도 구분 <i aria-hidden="true">→</i></button></div>
    <div class="bcards">${BOXES[BX.tab].map((b, i) => `<button type="button" class="bcard" data-bmod="${i}"><div class="iill" style="background:#fdfdfc">${boxPic(b)}</div>
      <div class="ibody"><span class="badge">참고 규격 · 내경·외경 확인 필요</span><h3>${b.n}</h3><p class="bdim"><b>${b.d.map(v => +(v / 10).toFixed(1)).join(' × ')}</b> cm</p><small>가로 × 세로 × 높이${b.x ? ' · ' + b.x : ''}</small><span class="ilink">크게 보기<i aria-hidden="true">→</i></span></div></button>`).join('')}</div></section>
    <section class="sec2" id="stk"><header class="sech"><span class="en">BOX STICKER</span><h2>박스 스티커 부착 위치</h2><p>마우스로 드래그하거나 면 선택 버튼을 눌러 부착 위치를 확인합니다.</p></header>
@@ -1743,7 +1840,7 @@ const MODEL3D = {
   a3a: {type: 'box', scns: ['lblok', 'lblbad'], ang: [-46, -40]}, a3b: {type: 'box', scns: ['compok', 'compno'], ang: [-16, -24]},
   'BOX-03': {type: 'box', scns: ['normal', 'missing']}, 'BOX-04': {type: 'box', scns: ['normal', 'taped']},
   'SOL-01': {type: 'bag', scns: ['bagok', 'bagsame']}, 'SOL-04': {type: 'bag', scns: ['flatok', 'sealtape']}, 'BOX-07': {type: 'scale'}};
-const m3Of = x => x ? (MODEL3D[x.id] || MODEL3D[x.rid]) : null;
+const m3Of = x => x && !['s3b07','a3b07','h4b07'].includes(x.id) ? (MODEL3D[x.id] || MODEL3D[x.rid]) : null;
 const SCN = {sizeok: '정상 · 규격 이내', sizeover: '불량 · 규격 초과', rfidok: '정상 · 칩 평평', rfidbad: '불량 · 접힘·바늘 구멍', sealgap: '불량 · 접착 빈틈',
   padok: '정상 · 상단 간지', padno: '불량 · 간지 없음', marginok: '정상 · 여백 정리', marginbad: '불량 · 과도한 여유', pstkok: '정상 · 스티커만', pstktape: '불량 · 스티커 위 테이프',
   lblok: '정상 · 라벨 일치', lblbad: '불량 · 라벨 불일치', compok: '정상 · 구성표 부착', compno: '불량 · 구성표 없음',
@@ -1969,21 +2066,21 @@ function printSheet(b) {
   const n = b.steps.length, per = n >= 3 ? 1 : n === 2 ? 2 : 3;   /* 단계가 적으면 한 단계를 여러 단으로 나눔 → 항상 3~4단 */
   return `<section class="pp"><div class="ph-h"><div style="display:flex;align-items:center;gap:6mm"><img src="${$('.logo .w').src}" alt="K2 KOREA"><div><div class="en">K2 협력사 납품 가이드 · ${esc(b.cat)}</div><h1>${esc(b.title)}</h1></div></div><p>${esc(b.sub)}</p></div>
    <div class="ph-m" style="grid-template-columns:${b.steps.map(() => `${per}fr`).join(' ')}">${b.steps.map(st => `<section><span class="en">STEP 0${st.n}</span><h3>${esc(st.t)}</h3>${st.art ? `<div class="ph-a">${st.art}</div>` : ''}<ul style="column-count:${per};column-fill:${per > 1 ? 'balance' : 'auto'}">${st.items.map(id => { const x = IT[id]; if (!x) return ''; return `<li>${esc(x.text)}${x.why ? `<small>이유: ${rtx(x.why)}</small>` : ''}${x.tag ? `<small>${tag(x.tag)}</small>` : ''}</li>`; }).join('')}</ul></section>`).join('')}</div>
-   <div class="ph-f"><span>사진과 자세한 안내는 납품 가이드 사이트에서 확인하세요 · sujan0326-cloud.github.io/partner-guide</span><span>K2 KOREA · YEOJU LOGISTICS CENTER</span></div></section>`;
+   <div class="ph-f"><span>${printSource()} · 세부 기준은 다음 장에 이어집니다.</span><span>K2 KOREA · YEOJU LOGISTICS CENTER</span></div></section>`;
 }
-function printDocSheet(b) {  /* 세로형: 원문 표와 화면에 우선 표시하는 사진을 포함 */
+function printDocSheet(b,withPhotos=true) {  /* 세로형: 원문 표와 화면에 우선 표시하는 사진을 포함 */
   let k = 0;
-  const pics = x => k2rPhotoPlan(x).shown.map(q => `<figure><div class="pdi"><img src="${q[1]}" alt="${esc(q[2])}"></div><figcaption><b class="${kcls(q)}">${k2rPhotoLabel(q)}</b>${esc(q[2])}</figcaption></figure>`).join('');
-  return `<section class="pd k2r-print"><div class="pdh"><img src="${$('.logo .d').src}" alt="K2 KOREA"><div><span>K2 협력사 납품 가이드 · ${esc(b.cat)}</span><h1>${esc(b.title)}</h1></div></div>
+  const pics = x => k2rPhotoPlan(x).list.map(q => `<figure><div class="pdi"><img src="${q[1]}" alt="${esc(q[2])}"></div><figcaption><b class="${kcls(q)}">${k2rPhotoLabel(q)}</b>${esc(q[2])}</figcaption></figure>`).join('');
+  return `<section class="pd k2r-print"><p class="guide-edition">${printSource()}</p><div class="pdh"><img src="${$('.logo .d').src}" alt="K2 KOREA"><div><span>K2 협력사 납품 가이드 · ${esc(b.cat)}</span><h1>${esc(b.title)}</h1></div></div>
     ${b.steps.map(st => `<div class="pds"><h2><span>STEP ${String(st.n).padStart(2, '0')}</span>${esc(st.t)}</h2>${st.items.map(id => {
-      const x = IT[id]; if (!x) return ''; k++; const ph = pics(x);
+      const x = IT[id]; if (!x) return ''; k++; const ph = withPhotos ? pics(x) : '';
       return `<article class="pdr${ph ? '' : ' np'}"><div class="pdt"><div class="pdn">${String(k).padStart(2, '0')}${x.tag ? ' ' + k2rRuleTag(x.tag) : ''}</div><h3>${esc(x.text)}</h3>
         ${x.why ? `<p><b>기준 설명</b> ${rtx(x.why)}</p>` : ''}${x.exc ? `<p><b>조건·주의사항</b> ${rtx(x.exc)}</p>` : ''}${x.act ? `<p><b>작업·대응 안내</b> ${rtx(x.act)}</p>` : ''}</div>
         ${ph ? `<div class="pdp">${ph}</div>` : ''}${k2rTable(x, true)}</article>`;
     }).join('')}</div>`).join('')}</section>`;
 }
 function printFirstSheet() {  /* 납품 가이드(처음 납품 체크리스트) 한 장 인쇄 */
-  return `<section class="pd"><div class="pdh"><img src="${$('.logo .d').src}" alt="K2 KOREA"><div><span>K2 협력사 납품 가이드 · 센터 안내</span><h1>처음 납품하시나요? · 납품 가이드</h1></div></div>
+  return `<section class="pd"><p class="guide-edition">${printSource()}</p><div class="pdh"><img src="${$('.logo .d').src}" alt="K2 KOREA"><div><span>K2 협력사 납품 가이드 · 센터 안내</span><h1>처음 납품하시나요? · 납품 가이드</h1></div></div>
    <div class="pds"><h2><span>CHECKLIST</span>아래 순서대로 확인하면 첫 납품을 준비할 수 있습니다</h2>${FIRST.map((f, i) => { const b = byId[f.go] || {};
      return `<article class="pdr np pfr"><div class="pdt"><div class="pdn"><span class="pck"></span>${String(i + 1).padStart(2, '0')}</div><h3>${esc(f.t)}</h3><p>${esc(f.d)}</p><p class="pfp">사이트 위치: ${esc(b.cat || '')} › ${esc((f.more || []).map(m => m[1]).join(', ') || GTAB[f.go] || b.tab || '')}</p></div></article>`; }).join('')}</div>
    <p class="pff">사진과 자세한 기준은 납품 가이드 사이트에서 확인하세요 · sujan0326-cloud.github.io/partner-guide</p></section>`;
@@ -2003,9 +2100,9 @@ function printOpen() {
   let v = document.getElementById('pv');
   if (!v) { document.body.insertAdjacentHTML('beforeend', '<div class="zv pvw" id="pv" role="dialog" aria-modal="true" aria-label="인쇄할 페이지 고르기"><div class="pvb"></div></div>'); v = document.getElementById('pv'); }
   const cats = [...new Set(L.map(b => b.cat))];
-  v.querySelector('.pvb').innerHTML = `<div class="pvh"><h3>인쇄할 페이지 고르기</h3><button type="button" class="pvx" data-pv="close" aria-label="닫기">✕</button></div><div class="pvm"><label class="${PFMT === 'doc' ? 'on' : ''}"><input type="radio" name="pfmt" value="doc" ${PFMT === 'doc' ? 'checked' : ''}><b>사진 포함 상세 (세로)</b><small>A4 세로로 이어서, 기준마다 정상·불량 사진</small></label><label class="${PFMT === 'sum' ? 'on' : ''}"><input type="radio" name="pfmt" value="sum" ${PFMT === 'sum' ? 'checked' : ''}><b>한 장 요약 (가로)</b><small>페이지마다 A4 가로 1장, 기준만 글로 정리</small></label></div>
+  v.querySelector('.pvb').innerHTML = `<div class="pvh"><h3>인쇄할 페이지 고르기</h3><button type="button" class="pvx" data-pv="close" aria-label="닫기">✕</button></div><div class="pvm"><label class="${PFMT === 'doc' ? 'on' : ''}"><input type="radio" name="pfmt" value="doc" ${PFMT === 'doc' ? 'checked' : ''}><b>사진 포함 상세 (세로)</b><small>A4 세로로 이어서, 기준마다 정상·불량 사진</small></label><label class="${PFMT === 'sum' ? 'on' : ''}"><input type="radio" name="pfmt" value="sum" ${PFMT === 'sum' ? 'checked' : ''}><b>요약·세부 기준 (가로)</b><small>한 장 요약 뒤에 조건·예외·표를 사진 없이 인쇄</small></label></div>
     ${cats.map(c => `<div class="pvg"><b>${esc(c)}</b>${L.filter(b => b.cat === c).map(b => `<label><input type="checkbox" data-pvc="${b.id}" ${PSEL.has(b.id) ? 'checked' : ''}><span>${esc(b.tab)}</span><small>${b.steps.reduce((a, st) => a + st.items.length, 0)}개 기준</small></label>`).join('')}</div>`).join('')}
-    <div class="pvf"><button type="button" class="pvl" data-pv="all">전체 선택</button><button type="button" class="pvl" data-pv="none">선택 해제</button><span></span><button type="button" class="cbtn" data-pv="go" ${PSEL.size ? '' : 'disabled'}>${PFMT === 'sum' ? PSEL.size + '장 인쇄' : '인쇄'}</button></div>`;
+    <div class="pvf"><button type="button" class="pvl" data-pv="all">전체 선택</button><button type="button" class="pvl" data-pv="none">선택 해제</button><span></span><button type="button" class="cbtn" data-pv="go" ${PSEL.size ? '' : 'disabled'}>${'인쇄'}</button></div>`;
   v.classList.add('on'); document.body.style.overflow = 'hidden';
 }
 function printClose() { const v = document.getElementById('pv'); if (v) v.classList.remove('on'); document.body.style.overflow = ''; }
@@ -2014,7 +2111,7 @@ document.addEventListener('click', e => { const t = e.target.closest('[data-pv]'
   if (a === 'close') printClose();
   else if (a === 'all') { PSEL = new Set(printable().map(b => b.id)); printOpen(); }
   else if (a === 'none') { PSEL = new Set(); printOpen(); }
-  else if (a === 'go') { const ids = printable().filter(b => PSEL.has(b.id)); const P = $('#print'); if (PFMT === 'doc') { P.className = 'doc'; P.innerHTML = ids.map(printDocSheet).join(''); } else { P.className = ''; P.innerHTML = ids.map(printSheet).join(''); printFit(); } printClose();
+  else if (a === 'go') { const ids = printable().filter(b => PSEL.has(b.id)); const P = $('#print'); if (PFMT === 'doc') { P.className = 'doc'; P.innerHTML = ids.map(b=>printDocSheet(b)).join(''); } else { P.className = ''; P.innerHTML = ids.map(b=>printSheet(b)+'<div class="guide-appendix">'+printDocSheet(b,false)+'</div>').join(''); printFit(); } printClose();
     setTimeout(() => { try { window.print(); } catch (err) { toast('이 화면에서는 인쇄가 막혀 있습니다.'); } }, 120); } });
 
 /* events */
@@ -2094,10 +2191,11 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-iph]
 document.addEventListener('click', e => { const b = e.target.closest('[data-cph]'); if (!b) return; const ph = CENTERS[cIdx].photos || []; ZV = {list: ph.map(p => ['참고', srcOf(p[0]), p[1], 'etc']), i: +b.dataset.cph}; zvShow(); });  // 센터 현장 사진 크게 보기
 $('#gnb').addEventListener('mouseleave', () => $('.hd').classList.remove('shut'));
 $('#gnb').addEventListener('keydown', e => { if (e.key === 'Tab') $('.hd').classList.remove('shut'); });
-window.addEventListener('beforeprint', () => { const p = $('#print'); if (p.className === 'form' || p.innerHTML.trim()) return; const b = byId[S.view]; if (b && printable().includes(b)) { p.className = ''; p.innerHTML = printSheet(b); printFit(); } });
+window.addEventListener('beforeprint', () => { const p = $('#print'); if (p.className === 'form' || p.innerHTML.trim()) return; const b = byId[S.view]; if (b && printable().includes(b)) { p.className='doc';p.innerHTML=printDocSheet(b); } });
 window.addEventListener('afterprint', () => { const p = $('#print'); if (p.className !== 'form') { p.innerHTML = ''; p.className = ''; } });
 window.addEventListener('afterprint', () => { $('#print').className = ''; });
-build(BASE); renderChrome(); route(); loadSheet();
+build(BASE); updateRevision(); renderChrome(); route(); loadSheet();
+document.querySelector('#guideSource button').addEventListener('click',loadSheet);
 }
 </script>
 </body>
